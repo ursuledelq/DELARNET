@@ -1,4 +1,4 @@
-// DelarNet logic. Expects postsData from posts.js (loaded first).
+
 let currentCategory = 'All';
 let currentPage = 1;
 const postsPerPage = 7;
@@ -152,7 +152,7 @@ window.addEventListener('keydown', (e) => {
 
 renderPosts();
 
-// y2k flavour: the signal meter jitters like a dial-up connection
+
 const signalText = document.getElementById('signalText');
 const signalBar = document.getElementById('signalBar');
 if (signalText && signalBar && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -163,7 +163,7 @@ if (signalText && signalBar && !window.matchMedia('(prefers-reduced-motion: redu
   }, 1800);
 }
 
-// ---------- author card: click an author in the sidebar ----------
+
 const authorCard = document.getElementById('authorCard');
 const acDrag = document.getElementById('acDrag');
 
@@ -193,7 +193,7 @@ function openAuthorCard(name, photoSrc, anchorEl) {
   const wasHidden = authorCard.hidden;
   authorCard.hidden = false;
 
-  // first open: place it next to the clicked author. Later opens keep the position the user dragged it to.
+
   if (wasHidden) {
     const w = authorCard.offsetWidth;
     const h = authorCard.offsetHeight;
@@ -221,7 +221,7 @@ document.querySelectorAll('.author-item[data-author]').forEach(item => {
 if (authorCard) {
   document.getElementById('acClose').addEventListener('click', closeAuthorCard);
 
-  // post links inside the card open the normal post modal
+  
   document.getElementById('acPosts').addEventListener('click', e => {
     const a = e.target.closest('a[data-post]');
     if (!a) return;
@@ -229,7 +229,6 @@ if (authorCard) {
     openModal(Number(a.dataset.post));
   });
 
-  // drag by the title bar (mouse + touch via pointer events)
   let dragging = false, offX = 0, offY = 0;
   acDrag.addEventListener('pointerdown', e => {
     if (e.target.closest('button')) return;
