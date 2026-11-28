@@ -95,7 +95,7 @@
           </div>
 
           <div class="author-list">
-            <div class="author-item">
+            <div class="author-item" data-author="istorija.exe" role="button" tabindex="0" title="Atidaryti profilį">
               <div class="avatar" aria-hidden="true"><img src="https://i.pinimg.com/1200x/e0/1c/c4/e01cc4f98b15302214a649a3b061ae90.jpg" alt=""></div>
               <div class="author-text">
                 <div class="author-name">istorija.exe</div>
@@ -103,7 +103,7 @@
               </div>
             </div>
 
-            <div class="author-item">
+            <div class="author-item" data-author="diplomatija.io" role="button" tabindex="0" title="Atidaryti profilį">
               <div class="avatar" aria-hidden="true"><img src="https://i.pinimg.com/1200x/dc/6b/d3/dc6bd3568af68d8614c3dc19e75822e4.jpg" alt=""></div>
               <div class="author-text">
                 <div class="author-name">diplomatija.io</div>
@@ -111,7 +111,7 @@
               </div>
             </div>
 
-            <div class="author-item">
+            <div class="author-item" data-author="global.net" role="button" tabindex="0" title="Atidaryti profilį">
               <div class="avatar" aria-hidden="true"><img src="https://i.pinimg.com/1200x/c2/e1/c5/c2e1c5867d01fa016fa47036a12560be.jpg" alt=""></div>
               <div class="author-text">
                 <div class="author-name">global.net</div>
@@ -119,7 +119,7 @@
               </div>
             </div>
 
-            <div class="author-item">
+            <div class="author-item" data-author="ldk.history" role="button" tabindex="0" title="Atidaryti profilį">
               <div class="avatar" aria-hidden="true"><img src="https://i.pinimg.com/1200x/64/fd/9e/64fd9e71b07a0ea2f87ee45d2a65ceb2.jpg" alt=""></div>
               <div class="author-text">
                 <div class="author-name">ldk.history</div>
@@ -127,7 +127,7 @@
               </div>
             </div>
 
-            <div class="author-item">
+            <div class="author-item" data-author="partizanai.net" role="button" tabindex="0" title="Atidaryti profilį">
               <div class="avatar" aria-hidden="true"><img src="https://i.pinimg.com/1200x/d9/53/08/d953080932b8158d18be7510bc39a5da.jpg" alt=""></div>
               <div class="author-text">
                 <div class="author-name">partizanai.net</div>
@@ -135,7 +135,7 @@
               </div>
             </div>
 
-            <div class="author-item">
+            <div class="author-item" data-author="history.of.law" role="button" tabindex="0" title="Atidaryti profilį">
               <div class="avatar" aria-hidden="true"><img src="https://i.pinimg.com/736x/d3/72/a7/d372a755186ec9967d6da14bebe803c5.jpg" alt=""></div>
               <div class="author-text">
                 <div class="author-name">history.of.law</div>
@@ -143,7 +143,7 @@
               </div>
             </div>
 
-            <div class="author-item">
+            <div class="author-item" data-author="media.law" role="button" tabindex="0" title="Atidaryti profilį">
               <div class="avatar" aria-hidden="true"><img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3dkcHR2cmtsaGZnZW0wbmZwdHF2YXNpYTVqM2MzNXI0ZWtjOTVxYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/INl6MxBDETLXjLuqKm/giphy.gif" alt=""></div>
               <div class="author-text">
                 <div class="author-name">media.law</div>
@@ -216,7 +216,28 @@
     </div>
   </div>
 
+  <div class="author-card" id="authorCard" hidden role="dialog" aria-label="Autoriaus profilis">
+    <div class="ac-titlebar" id="acDrag">
+      <span class="ac-title">✠ <span id="acName"></span></span>
+      <button class="ac-close" id="acClose" type="button" aria-label="Uždaryti">×</button>
+    </div>
+    <div class="ac-body">
+      <div class="ac-top">
+        <img class="ac-photo" id="acPhoto" alt="">
+        <div>
+          <div class="ac-role" id="acRole"></div>
+          <div class="ac-bio" id="acBio"></div>
+        </div>
+      </div>
+      <div class="ac-section">Žinutės</div>
+      <div class="ac-msgs" id="acMsgs"></div>
+      <div class="ac-section">Postai</div>
+      <ul class="ac-posts" id="acPosts"></ul>
+    </div>
+  </div>
+
   <script src="posts.js"></script>
+  <script src="authors.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

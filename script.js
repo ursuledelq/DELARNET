@@ -41,6 +41,7 @@ function renderPosts() {
 
   postsContainer.innerHTML = pagePosts.map(post => `
     <article class="post">
+      <div class="file-tab">FILE_${String(post.id).padStart(3, '0')} //</div>
       <div class="head">
         <div class="meta">
           <div class="title">${post.title}</div>
@@ -59,6 +60,7 @@ function renderPosts() {
       </div>
       <div class="footer">
         <span class="readlink" onclick="openModal(${post.id})">⚔ Read Full Post</span>
+        <span class="barcode" aria-hidden="true"></span>
         <div class="like">
   <span class="heart"></span>
   <span class="like-label">Like</span>
@@ -143,7 +145,8 @@ window.addEventListener('keydown', (e) => {
     searchInput.focus();
   }
   if (e.key === 'Escape') {
-    if (modalBackdrop) modalBackdrop.classList.remove('show');
+    if (modalBackdrop && modalBackdrop.classList.contains('show')) modalBackdrop.classList.remove('show');
+    else closeAuthorCard();
   }
 });
 
@@ -158,4 +161,93 @@ if (signalText && signalBar && !window.matchMedia('(prefers-reduced-motion: redu
     signalText.textContent = v + '%';
     signalBar.style.width = v + '%';
   }, 1800);
+}
+
+// ---------- author card: click an author in the sidebar ----------
+const authorCard = document.getElementById('authorCard');
+const acDrag = document.getElementById('acDrag');
+
+function escapeHtml(str) {
+  return String(str).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function closeAuthorCard() {
+  if (authorCard) authorCard.hidden = true;
+}
+
+function openAuthorCard(name, photoSrc, anchorEl) {
+  const info = (typeof authorsData !== 'undefined' && authorsData[name]) || { role: '', bio: '', messages: [] };
+  const posts = postsData.filter(p => p.author === name).slice(0, 4);
+
+  document.getElementById('acName').textContent = name;
+  document.getElementById('acRole').textContent = info.role;
+  document.getElementById('acBio').textContent = info.bio;
+  document.getElementById('acPhoto').src = photoSrc;
+  document.getElementById('acMsgs').innerHTML = info.messages.map(m => `
+    <div class="ac-msg"><span class="ac-from">${escapeHtml(m.from)}</span> <span class="ac-when">${escapeHtml(m.when)}</span><div>${escapeHtml(m.text)}</div></div>
+  `).join('');
+  document.getElementById('acPosts').innerHTML = posts.length
+    ? posts.map(p => `<li><a href="#" data-post="${p.id}">⚔ ${escapeHtml(p.title)}</a></li>`).join('')
+    : '<li class="ac-empty">(dar nėra įrašų)</li>';
+
+  const wasHidden = authorCard.hidden;
+  authorCard.hidden = false;
+
+  // first open: place it next to the clicked author. Later opens keep the position the user dragged it to.
+  if (wasHidden) {
+    const w = authorCard.offsetWidth;
+    const h = authorCard.offsetHeight;
+    const r = anchorEl.getBoundingClientRect();
+    let left = r.right + 14;
+    if (left + w > window.innerWidth - 8) left = Math.max(8, (window.innerWidth - w) / 2);
+    let top = Math.min(Math.max(8, r.top - 30), Math.max(8, window.innerHeight - h - 8));
+    authorCard.style.left = left + 'px';
+    authorCard.style.top = top + 'px';
+  }
+  authorCard.querySelector('.ac-body').scrollTop = 0;
+}
+
+document.querySelectorAll('.author-item[data-author]').forEach(item => {
+  const open = () => {
+    const img = item.querySelector('img');
+    openAuthorCard(item.dataset.author, img ? img.src : '', item);
+  };
+  item.addEventListener('click', open);
+  item.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+  });
+});
+
+if (authorCard) {
+  document.getElementById('acClose').addEventListener('click', closeAuthorCard);
+
+  // post links inside the card open the normal post modal
+  document.getElementById('acPosts').addEventListener('click', e => {
+    const a = e.target.closest('a[data-post]');
+    if (!a) return;
+    e.preventDefault();
+    openModal(Number(a.dataset.post));
+  });
+
+  // drag by the title bar (mouse + touch via pointer events)
+  let dragging = false, offX = 0, offY = 0;
+  acDrag.addEventListener('pointerdown', e => {
+    if (e.target.closest('button')) return;
+    dragging = true;
+    const r = authorCard.getBoundingClientRect();
+    offX = e.clientX - r.left;
+    offY = e.clientY - r.top;
+    acDrag.setPointerCapture(e.pointerId);
+    authorCard.classList.add('dragging');
+  });
+  acDrag.addEventListener('pointermove', e => {
+    if (!dragging) return;
+    const maxX = window.innerWidth - authorCard.offsetWidth;
+    const maxY = window.innerHeight - 40;
+    authorCard.style.left = Math.min(Math.max(0, e.clientX - offX), Math.max(0, maxX)) + 'px';
+    authorCard.style.top = Math.min(Math.max(0, e.clientY - offY), maxY) + 'px';
+  });
+  const stop = () => { dragging = false; authorCard.classList.remove('dragging'); };
+  acDrag.addEventListener('pointerup', stop);
+  acDrag.addEventListener('pointercancel', stop);
 }
