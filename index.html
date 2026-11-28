@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delarnet</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Source+Serif+4:wght@400;600;700&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="window" role="application" aria-label="Delarnet Blog Window">
+    <div class="titlebar">
+      <div class="left">
+        <span class="badge-dot" aria-hidden="true"></span>
+        <div class="appname">Delarnet</div>
+      </div>
+      <div class="controls" aria-hidden="true">
+        <span class="ctrl"></span><span class="ctrl"></span><span class="ctrl"></span>
+      </div>
+    </div>
+
+    <div class="ticker" aria-hidden="true">
+      <span>⚔ SVEIKI ATVYKĘ Į DELARNET ⚔ ANNO MMXXVI ⚔ BEWARE, TRAVELLER: HISTORY EXAM AHEAD ⚔ BEST VIEWED IN NETSCAPE 4.0 ⚔ 🏰 ⚔</span>
+    </div>
+
+    <div class="toolbar">
+      <button class="btn primary" id="btnNewPost" type="button">New Post</button>
+
+      <div class="chip" data-active="true" id="chipAll" role="button" tabindex="0" aria-label="Show all posts">
+        <span class="mini"></span> All
+      </div>
+      <div class="chip" data-active="false" id="chipDesign" role="button" tabindex="0" aria-label="Filter Lithuania posts">
+        <span class="mini"></span> Lietuva
+      </div>
+      <div class="chip" data-active="false" id="chipDev" role="button" tabindex="0" aria-label="Filter world posts">
+        <span class="mini"></span> pasaulis
+      </div>
+
+      <div class="input" aria-label="Search posts">
+        <label for="search">Paieška</label>
+        <input id="search" type="search" placeholder="Kas ieškos tas ir ras...(vesk raktažodžius)" />
+      </div>
+    </div>
+
+    <div class="content">
+      <aside class="sidebar">
+        <div class="side-header">
+          <span>System Panel</span>
+          <span class="ver">v1.0</span>
+        </div>
+
+        <div class="side-body">
+          <div class="meter" aria-label="Blog activity meter">
+            <div class="row">
+              <span>Signal</span>
+              <span id="signalText">62%</span>
+            </div>
+            <div class="bar" aria-hidden="true"><span id="signalBar"></span></div>
+          </div>
+
+          <div class="meter">
+            <div class="row">
+              <span>Cache</span>
+              <span id="cacheText">ready</span>
+            </div>
+            <div class="bar" aria-hidden="true"><span class="cache-fill"></span></div>
+          </div>
+
+          <button class="btn" type="button" id="btnAbout" style="width:100%; text-align:left;">
+            Help / About
+          </button>
+
+          <div class="meter">
+            <div class="row">
+              <span>Quick Keys</span>
+              <span class="kbd">Ctrl</span>
+            </div>
+            <div class="keys-list">
+              <div><span class="kbd">F</span> = Paieška</div>
+              <div><span class="kbd">N</span> = Naujas puslapis (neveikia)</div>
+              <div><span class="kbd">Esc</span> = Uždaryti langą</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="authors-panel" aria-label="System Panel authors">
+          <div class="ah">
+            <span>Authors</span>
+            <span class="count">{7} results</span>
+          </div>
+
+          <div class="author-list">
+            <div class="author-item">
+              <div class="avatar" aria-hidden="true"><img src="https://i.pinimg.com/1200x/e0/1c/c4/e01cc4f98b15302214a649a3b061ae90.jpg" alt=""></div>
+              <div class="author-text">
+                <div class="author-name">istorija.exe</div>
+                <div class="author-role">maketuotojas / istorija</div>
+              </div>
+            </div>
+
+            <div class="author-item">
+              <div class="avatar" aria-hidden="true"><img src="https://i.pinimg.com/1200x/dc/6b/d3/dc6bd3568af68d8614c3dc19e75822e4.jpg" alt=""></div>
+              <div class="author-text">
+                <div class="author-name">diplomatija.io</div>
+                <div class="author-role">rašytojas / geopolitika</div>
+              </div>
+            </div>
+
+            <div class="author-item">
+              <div class="avatar" aria-hidden="true"><img src="https://i.pinimg.com/1200x/c2/e1/c5/c2e1c5867d01fa016fa47036a12560be.jpg" alt=""></div>
+              <div class="author-text">
+                <div class="author-name">global.net</div>
+                <div class="author-role">tyryba / pasaulis</div>
+              </div>
+            </div>
+
+            <div class="author-item">
+              <div class="avatar" aria-hidden="true"><img src="https://i.pinimg.com/1200x/64/fd/9e/64fd9e71b07a0ea2f87ee45d2a65ceb2.jpg" alt=""></div>
+              <div class="author-text">
+                <div class="author-name">ldk.history</div>
+                <div class="author-role">rašytojas / LDK istorikas/ patriotas</div>
+              </div>
+            </div>
+
+            <div class="author-item">
+              <div class="avatar" aria-hidden="true"><img src="https://i.pinimg.com/1200x/d9/53/08/d953080932b8158d18be7510bc39a5da.jpg" alt=""></div>
+              <div class="author-text">
+                <div class="author-name">partizanai.net</div>
+                <div class="author-role">rašytojas / Lietuvos istorijos istorikas/ narkomanas</div>
+              </div>
+            </div>
+
+            <div class="author-item">
+              <div class="avatar" aria-hidden="true"><img src="https://i.pinimg.com/736x/d3/72/a7/d372a755186ec9967d6da14bebe803c5.jpg" alt=""></div>
+              <div class="author-text">
+                <div class="author-name">history.of.law</div>
+                <div class="author-role">Istorijos ir teisės analitikas</div>
+              </div>
+            </div>
+
+            <div class="author-item">
+              <div class="avatar" aria-hidden="true"><img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3dkcHR2cmtsaGZnZW0wbmZwdHF2YXNpYTVqM2MzNXI0ZWtjOTVxYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/INl6MxBDETLXjLuqKm/giphy.gif" alt=""></div>
+              <div class="author-text">
+                <div class="author-name">media.law</div>
+                <div class="author-role">Medijų ir saviraiškos laisvės ekspertas</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ad-panel">
+            <img src="https://i.pinimg.com/1200x/9b/0b/08/9b0b083b0ac3399b4804b4af86e2e0cb.jpg" alt="Advertisement">
+          </div>
+          <div class="ad-panel">
+            <img src="https://i.pinimg.com/736x/72/08/ad/7208adcb65aab4aae459005300171c91.jpg" alt="Advertisement">
+          </div>
+          <div class="ad-panel">
+            <img src="https://i.pinimg.com/736x/1d/6f/94/1d6f94201f606e4998803aa4f03052b0.jpg" alt="Advertisement">
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div class="main-header">
+          <div class="crumbs" aria-label="Breadcrumbs">
+            <span class="crumb" id="crumbHome" role="button" tabindex="0">Home</span>
+            <span class="crumb muted" id="crumbBlog" role="button" tabindex="0">Blog</span>
+            <span class="crumb muted" id="crumbArchive" role="button" tabindex="0">Archive</span>
+          </div>
+          <div class="results-count">{ <span id="resultsCount">0</span> } results</div>
+        </div>
+
+        <div class="posts" id="posts"></div>
+
+        <div class="pagination">
+          <div class="pagination-info" id="paginationInfo">Page 1 of 1</div>
+          <div class="pagination-controls">
+            <button class="btn page-btn" id="prevPageBtn" type="button">Previous</button>
+            <button class="btn page-btn" id="nextPageBtn" type="button">Next</button>
+          </div>
+        </div>
+
+        <div class="statusbar">
+          <div class="status-left">
+            <span class="blink" aria-hidden="true"></span>
+            <span class="cursor">connected://Delarnet.local</span>
+          </div>
+          <div>Sėkmės skaitant.</div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-label="Post modal">
+    <div class="modal">
+      <div class="mhead">
+        <div class="modal-title" id="modalTitle">Post Viewer</div>
+        <div class="controls" aria-hidden="true">
+          <span class="ctrl"></span><span class="ctrl"></span><span class="ctrl"></span>
+        </div>
+      </div>
+      <div class="mbody">
+        <div class="modal-sub" id="modalSub"></div>
+        <div class="modal-article">
+          <div class="modal-article-label">Straipsniai</div>
+          <div id="modalContent"></div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn" type="button" id="btnCloseModal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="posts.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
