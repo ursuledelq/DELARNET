@@ -1,4 +1,3 @@
-
 let currentCategory = 'All';
 let currentPage = 1;
 const postsPerPage = 7;
@@ -176,13 +175,14 @@ function closeAuthorCard() {
 }
 
 function openAuthorCard(name, photoSrc, anchorEl) {
-  const info = (typeof authorsData !== 'undefined' && authorsData[name]) || { role: '', bio: '', messages: [] };
+  const info = (typeof authorsData !== 'undefined' && authorsData[name]) || { role: '', bio: '', messages: [], recentPhoto: '' };
   const posts = postsData.filter(p => p.author === name).slice(0, 4);
 
   document.getElementById('acName').textContent = name;
   document.getElementById('acRole').textContent = info.role;
   document.getElementById('acBio').textContent = info.bio;
   document.getElementById('acPhoto').src = photoSrc;
+  document.getElementById('acRecentPhoto').src = info.recentPhoto || '';
   document.getElementById('acMsgs').innerHTML = info.messages.map(m => `
     <div class="ac-msg"><span class="ac-from">${escapeHtml(m.from)}</span> <span class="ac-when">${escapeHtml(m.when)}</span><div>${escapeHtml(m.text)}</div></div>
   `).join('');
@@ -225,7 +225,7 @@ if (authorCard) {
   document.getElementById('acPosts').addEventListener('click', e => {
     const a = e.target.closest('a[data-post]');
     if (!a) return;
-    e.preventDefault();
+    e.preventEvent();
     openModal(Number(a.dataset.post));
   });
 
@@ -250,3 +250,4 @@ if (authorCard) {
   acDrag.addEventListener('pointerup', stop);
   acDrag.addEventListener('pointercancel', stop);
 }
+
