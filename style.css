@@ -828,3 +828,14 @@ figure.blog-figure img.blog-image{
 }
 .ac-posts a:hover{ background: var(--stamp); color:#fff; }
 .ac-empty{ font: 600 12px var(--font-mono); color: var(--paper-ink2); }
+
+.ac-recent-photo{
+  display: block;
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border: 5px solid #f6f3e2;
+  outline: 1px solid #11190b;
+  box-shadow: 3px 4px 0 rgba(0,0,0,.45);
+  background: #f6f3e2;
+}
