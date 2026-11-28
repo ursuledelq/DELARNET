@@ -3,7 +3,7 @@ const authorsData = {
   "istorija.exe": {
     role: "maketuotojas / istorija",
     bio: "Daro šitą svetainę 3 val. nakties. Žino visas datas, bet nežino, kada miegoti. Smash otas fon bismarkas.",
-    recentPhoto: "",
+    recentPhoto: "https://i.pinimg.com/1200x/96/11/56/961156a1322576d9e72b32926c09609b.jpg",
     messages: [
       { from: "kryžiuočiukas99", when: "2 d. ago", text: "ar Žalgirio mūšis tikrai 1410? patikrink dar kartą" },
       { from: "zemaitis.exe", when: "5 d. ago", text: "tavo chronologija išgelbėjo mano pažymį, ačiū" },
@@ -13,7 +13,7 @@ const authorsData = {
   "diplomatija.io": {
     role: "rašytojas / geopolitika",
     bio: "Sutartis skaito dėl pramogos. Mėgstamiausia frazė: „tai priklauso nuo konteksto“. Vestfalijos taika – asmeninis hobis.",
-    recentPhoto: "",
+    recentPhoto: "https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjBmMzFoNGcxOWU1cTg4czE5aWlsajFhYmE2bDk1emFndGc2cjhjdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fLmeWlhr4dtRyqUo2o/giphy.gif",
     messages: [
       { from: "versalis_vibes", when: "1 d. ago", text: "Versalio sutartis vis dar mane skaudina" },
       { from: "nato_enjoyer", when: "4 d. ago", text: "gali paaiškinti Vestfalijos taiką paprastai?" },
@@ -23,7 +23,7 @@ const authorsData = {
   "global.net": {
     role: "tyryba / pasaulis",
     bio: "Tyrinėja pasaulį per senus žemėlapius ir nutekėjusius dokumentus. Veikia 24/7 (ne). Šaltasis karas – mėgstamiausias sezonas.",
-    recentPhoto: "",
+    recentPhoto: "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2VjcGNtaGR2bHhwNzBsZm5sdDdyNnR2MWo5d29rYjM4ZWc0YW1uaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/lp1Ia2U5wWUW9fdzfy/giphy.gif",
     messages: [
       { from: "iron.curtain", when: "3 d. ago", text: "tung tung tung sahur" },
       { from: "potsdam_pete", when: "6 d. ago", text: "Verdeno postas buvo sunkus, bet geras" },
@@ -33,7 +33,7 @@ const authorsData = {
   "ldk.history": {
     role: "rašytojas / LDK istorikas / patriotas",
     bio: "Mindaugas, Gediminas, Vytautas ir kavos puodelis. Nuorodos į šaltinius privalomos. Jei kas sako, kad LDK maža – paruoštas 40 puslapių atsakymas.",
-    recentPhoto: "",
+    recentPhoto: "https://i.pinimg.com/736x/5b/82/6e/5b826e72b8c825ff7fc85b6ee8c2a88d.jpg",
     messages: [
       { from: "vytautas.rocks", when: "1 d. ago", text: "Vytautas Didysis – GOAT" },
       { from: "kunigaikstis_404", when: "5 d. ago", text: "puslapis su Žalgiriu nesikrauna :(" },
@@ -43,7 +43,7 @@ const authorsData = {
   "partizanai.net": {
     role: "rašytojas / Lietuvos istorijos istorikas",
     bio: "Miško broliai, ryšininkai, bunkeriai. Norit čiupa čiupso? Dm insta: lordashenris",
-    recentPhoto: "",
+    recentPhoto: "https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDNvbmx0eTVqZXJ5Z3d2anZmNmU0Y3M4czBwZWM1ZmY0dm0zcTRtaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/24MlC0gDHUAKY/giphy.gif",
     messages: [
       { from: "miskas.exe", when: "2 d. ago", text: "žodynas labai pravertė egzamino metu" },
       { from: "bunkeris_01", when: "6 d. ago", text: "gal galima daugiau apie ryšininkus?" },
@@ -63,7 +63,7 @@ const authorsData = {
   "media.law": {
     role: "Medijų ir saviraiškos laisvės ekspertas",
     bio: "Saviraiškos laisvė, EŽTK 10 straipsnis, DSA ir EMFA. Jei šaltinis nenurodytas – teiginys neegzistuoja.",
-    recentPhoto: "",
+    recentPhoto: "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmhleXNhZG5iNnJkanU1Z2R2c2dnN2djOWJpYjI4NzdsdGF3bTQwYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5R344W38ov5mX2QHcI/giphy.gif",
     messages: [
       { from: "handyside", when: "1 d. ago", text: "10 straipsnis peak" },
       { from: "lrt.watch", when: "4 d. ago", text: "EMFA postas buvo super aiškus" },
