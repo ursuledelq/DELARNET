@@ -2,7 +2,7 @@
 const authorsData = {
   "istorija.exe": {
     role: "maketuotojas / istorija",
-    bio: "Daro šitą svetainę 3 val. nakties. Žino visas datas, bet nežino, kada miegoti. Imperijos, karvedžiai ir chronologijos – mano kenkėjai ir mano šeima.",
+    bio: "Daro šitą svetainę 3 val. nakties. Žino visas datas, bet nežino, kada miegoti. Smash otas fon bismarkas.",
     messages: [
       { from: "kryžiuočiukas99", when: "2 d. ago", text: "ar Žalgirio mūšis tikrai 1410? patikrink dar kartą" },
       { from: "zemaitis.exe", when: "5 d. ago", text: "tavo chronologija išgelbėjo mano pažymį, ačiū" },
@@ -38,7 +38,7 @@ const authorsData = {
   },
   "partizanai.net": {
     role: "rašytojas / Lietuvos istorijos istorikas",
-    bio: "Miško broliai, ryšininkai, bunkeriai. Rašo rimtai, juokauja tik profilyje. Laisvės kovų žodynas – gyvenimo darbas.",
+    bio: "Miško broliai, ryšininkai, bunkeriai. Norit čiupa čiupso? Dm insta: lordashenris",
     messages: [
       { from: "miskas.exe", when: "2 d. ago", text: "žodynas labai pravertė egzamino metu" },
       { from: "bunkeris_01", when: "6 d. ago", text: "gal galima daugiau apie ryšininkus?" },
@@ -47,7 +47,7 @@ const authorsData = {
   },
   "history.of.law": {
     role: "Istorijos ir teisės analitikas",
-    bio: "Teisės istorija: nuo Atėnų iki Konstitucijos. Mėgsta straipsnius, ypač tuos su dalimis ir punktais. Cenzūros nemėgsta (aišku).",
+    bio: "Y QUE FUE",
     messages: [
       { from: "statutas.1588", when: "3 d. ago", text: "Trečiasis Statutas vis dar geriausias" },
       { from: "lex.nerd", when: "7 d. ago", text: "kur galima rasti tą cenzūros lentelę?" },
