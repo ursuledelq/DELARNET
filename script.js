@@ -79,7 +79,7 @@ const chips = {
 };
 
 Object.keys(chips).forEach(cat => {
-  if (chips[cat]) { 
+  if (chips[cat]) {
     chips[cat].addEventListener('click', () => {
       Object.keys(chips).forEach(c => chips[c] && chips[c].setAttribute('data-active', 'false'));
       chips[cat].setAttribute('data-active', 'true');
@@ -151,7 +151,6 @@ window.addEventListener('keydown', (e) => {
 
 renderPosts();
 
-
 const signalText = document.getElementById('signalText');
 const signalBar = document.getElementById('signalBar');
 if (signalText && signalBar && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -162,9 +161,9 @@ if (signalText && signalBar && !window.matchMedia('(prefers-reduced-motion: redu
   }, 1800);
 }
 
-
 const authorCard = document.getElementById('authorCard');
 const acDrag = document.getElementById('acDrag');
+const lastAuthorActivity = new Map();
 
 function escapeHtml(str) {
   return String(str).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -175,7 +174,7 @@ function closeAuthorCard() {
 }
 
 function openAuthorCard(name, photoSrc, anchorEl) {
-  const info = (typeof authorsData !== 'undefined' && authorsData[name]) || { role: '', bio: '', messages: [], recentPhoto: '' };
+  const info = (typeof authorsData !== 'undefined' && authorsData[name]) || { role: '', bio: '', messages: [], recentPhoto: '', activity: [] };
   const posts = postsData.filter(p => p.author === name).slice(0, 4);
 
   document.getElementById('acName').textContent = name;
@@ -190,9 +189,38 @@ function openAuthorCard(name, photoSrc, anchorEl) {
     ? posts.map(p => `<li><a href="#" data-post="${p.id}">⚔ ${escapeHtml(p.title)}</a></li>`).join('')
     : '<li class="ac-empty">(dar nėra įrašų)</li>';
 
+  const acPosts = document.getElementById('acPosts');
+  let activityHeading = document.getElementById('acActivityHeading');
+  let activityBox = document.getElementById('acActivity');
+  if (!activityHeading || !activityBox) {
+    activityHeading = document.createElement('div');
+    activityHeading.id = 'acActivityHeading';
+    activityHeading.className = 'ac-section';
+    activityHeading.textContent = 'Recent activity';
+    activityBox = document.createElement('div');
+    activityBox.id = 'acActivity';
+    activityBox.className = 'ac-activity';
+    acPosts.insertAdjacentElement('afterend', activityHeading);
+    activityHeading.insertAdjacentElement('afterend', activityBox);
+  }
+  const activities = Array.isArray(info.activity) ? info.activity : [];
+  if (activities.length) {
+    const previousActivity = lastAuthorActivity.get(name);
+    const choices = activities.length > 1
+      ? activities.filter(activity => activity !== previousActivity)
+      : activities;
+    const activity = choices[Math.floor(Math.random() * choices.length)];
+    activityBox.textContent = activity;
+    lastAuthorActivity.set(name, activity);
+    activityHeading.hidden = false;
+    activityBox.hidden = false;
+  } else {
+    activityHeading.hidden = true;
+    activityBox.hidden = true;
+  }
+
   const wasHidden = authorCard.hidden;
   authorCard.hidden = false;
-
 
   if (wasHidden) {
     const w = authorCard.offsetWidth;
@@ -221,11 +249,10 @@ document.querySelectorAll('.author-item[data-author]').forEach(item => {
 if (authorCard) {
   document.getElementById('acClose').addEventListener('click', closeAuthorCard);
 
-  
   document.getElementById('acPosts').addEventListener('click', e => {
     const a = e.target.closest('a[data-post]');
     if (!a) return;
-    e.preventEvent();
+    e.preventDefault();
     openModal(Number(a.dataset.post));
   });
 
@@ -250,4 +277,3 @@ if (authorCard) {
   acDrag.addEventListener('pointerup', stop);
   acDrag.addEventListener('pointercancel', stop);
 }
-
