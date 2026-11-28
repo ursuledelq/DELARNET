@@ -1,5 +1,4 @@
-// DelarNet authors: bio, fake chat messages. Keys match the "author" field in posts.js.
-// Photos are taken from the sidebar <img>, posts are looked up automatically.
+
 const authorsData = {
   "istorija.exe": {
     role: "maketuotojas / istorija",
@@ -16,14 +15,14 @@ const authorsData = {
     messages: [
       { from: "versalis_vibes", when: "1 d. ago", text: "Versalio sutartis vis dar mane skaudina" },
       { from: "nato_enjoyer", when: "4 d. ago", text: "gali paaiškinti Vestfalijos taiką paprastai?" },
-      { from: "neutral.zone", when: "7 d. ago", text: "pirmas! (nesiimu jokios pusės)" }
+      { from: "neutral.zone", when: "7 d. ago", text: "first" }
     ]
   },
   "global.net": {
     role: "tyryba / pasaulis",
     bio: "Tyrinėja pasaulį per senus žemėlapius ir nutekėjusius dokumentus. Veikia 24/7 (ne). Šaltasis karas – mėgstamiausias sezonas.",
     messages: [
-      { from: "iron.curtain", when: "3 d. ago", text: "dvipolis pasaulis atrodo kaip šachmatai su branduoline lenta" },
+      { from: "iron.curtain", when: "3 d. ago", text: "tung tung tung sahur" },
       { from: "potsdam_pete", when: "6 d. ago", text: "Verdeno postas buvo sunkus, bet geras" },
       { from: "mapnerd", when: "11 d. ago", text: "daugiau žemėlapių prašau 🗺" }
     ]
@@ -32,7 +31,7 @@ const authorsData = {
     role: "rašytojas / LDK istorikas / patriotas",
     bio: "Mindaugas, Gediminas, Vytautas ir kavos puodelis. Nuorodos į šaltinius privalomos. Jei kas sako, kad LDK maža – paruoštas 40 puslapių atsakymas.",
     messages: [
-      { from: "vytautas.rocks", when: "1 d. ago", text: "Vytautas Didysis – GOAT, ginčų nėra" },
+      { from: "vytautas.rocks", when: "1 d. ago", text: "Vytautas Didysis – GOAT" },
       { from: "kunigaikstis_404", when: "5 d. ago", text: "puslapis su Žalgiriu nesikrauna :(" },
       { from: "radvila.fan", when: "8 d. ago", text: "man trūksta daugiau Radvilų" }
     ]
@@ -43,7 +42,7 @@ const authorsData = {
     messages: [
       { from: "miskas.exe", when: "2 d. ago", text: "žodynas labai pravertė egzamino metu" },
       { from: "bunkeris_01", when: "6 d. ago", text: "gal galima daugiau apie ryšininkus?" },
-      { from: "sausio13", when: "12 d. ago", text: "gerbiu. tęsk." }
+      { from: "sausio13", when: "12 d. ago", text: "ar tiesa, kad tau patinka nepilnamečiai?" }
     ]
   },
   "history.of.law": {
@@ -52,14 +51,14 @@ const authorsData = {
     messages: [
       { from: "statutas.1588", when: "3 d. ago", text: "Trečiasis Statutas vis dar geriausias" },
       { from: "lex.nerd", when: "7 d. ago", text: "kur galima rasti tą cenzūros lentelę?" },
-      { from: "teisme.tyla", when: "10 d. ago", text: "išmokau visą postą atmintinai, padėkit" }
+      { from: "teisme.tyla", when: "10 d. ago", text: "išmokau visą postą atmintinai" }
     ]
   },
   "media.law": {
     role: "Medijų ir saviraiškos laisvės ekspertas",
     bio: "Saviraiškos laisvė, EŽTK 10 straipsnis, DSA ir EMFA. Jei šaltinis nenurodytas – teiginys neegzistuoja.",
     messages: [
-      { from: "handyside", when: "1 d. ago", text: "10 straipsnis niekada nemiega" },
+      { from: "handyside", when: "1 d. ago", text: "10 straipsnis peak" },
       { from: "lrt.watch", when: "4 d. ago", text: "EMFA postas buvo super aiškus" },
       { from: "dsa_dude", when: "9 d. ago", text: "ar DSA taikomas ir mažoms platformoms?" }
     ]
