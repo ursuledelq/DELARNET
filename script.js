@@ -164,10 +164,77 @@ if (signalText && signalBar && !window.matchMedia('(prefers-reduced-motion: redu
 const authorCard = document.getElementById('authorCard');
 const acDrag = document.getElementById('acDrag');
 const lastAuthorActivity = new Map();
+const authorStatuses = new Map();
+const statusOptions = [
+  { key: 'online', label: 'Online' },
+  { key: 'offline', label: 'Offline' },
+  { key: 'away', label: 'Away' },
+  { key: 'horny', label: 'Horny' }
+];
+
+// Statuses are assigned randomly on load and refreshed periodically.
+// Styling is injected here so the page needs no extra stylesheet or HTML edits.
+const authorStatusStyles = document.createElement('style');
+authorStatusStyles.textContent = `
+  .author-status{display:inline-flex;align-items:center;gap:5px;margin-top:3px;font:600 10px var(--font-mono);color:var(--paper-ink2)}
+  .author-status-dot{width:7px;height:7px;display:inline-block;border:1px solid #11190b;background:#777;flex:0 0 auto}
+  .author-status[data-status="online"] .author-status-dot{background:#1f9c40;box-shadow:0 0 5px rgba(31,156,64,.65)}
+  .author-status[data-status="offline"] .author-status-dot{background:#777}
+  .author-status[data-status="away"] .author-status-dot{background:#e6c65a}
+  .author-status[data-status="horny"] .author-status-dot{background:#c8372d;box-shadow:0 0 5px rgba(200,55,45,.55)}
+  .ac-profile-status{margin:0 0 6px}
+`;
+document.head.appendChild(authorStatusStyles);
 
 function escapeHtml(str) {
   return String(str).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
+
+function getRandomStatus(previousKey) {
+  const choices = statusOptions.filter(status => status.key !== previousKey);
+  return choices[Math.floor(Math.random() * choices.length)];
+}
+
+function setStatusBadge(badge, status) {
+  if (!badge) return;
+  badge.dataset.status = status.key;
+  badge.setAttribute('aria-label', `Status: ${status.label}`);
+  const label = badge.querySelector('.author-status-label');
+  if (label) label.textContent = status.label;
+}
+
+function updateAuthorStatus(name) {
+  const status = getRandomStatus(authorStatuses.get(name)?.key);
+  authorStatuses.set(name, status);
+  document.querySelectorAll(`.author-item[data-author="${CSS.escape(name)}"] .author-status`).forEach(badge => setStatusBadge(badge, status));
+  const profileStatus = document.getElementById('acStatus');
+  if (authorCard && !authorCard.hidden && document.getElementById('acName').textContent === name) {
+    setStatusBadge(profileStatus, status);
+  }
+}
+
+function initializeAuthorStatuses() {
+  document.querySelectorAll('.author-item[data-author]').forEach(item => {
+    const name = item.dataset.author;
+    const authorText = item.querySelector('.author-text');
+    if (!authorText) return;
+    let badge = authorText.querySelector('.author-status');
+    if (!badge) {
+      badge = document.createElement('div');
+      badge.className = 'author-status';
+      badge.innerHTML = '<span class="author-status-dot" aria-hidden="true"></span><span class="author-status-label"></span>';
+      authorText.appendChild(badge);
+    }
+    const status = getRandomStatus();
+    authorStatuses.set(name, status);
+    setStatusBadge(badge, status);
+  });
+}
+
+initializeAuthorStatuses();
+setInterval(() => {
+  authorStatuses.forEach((_status, name) => updateAuthorStatus(name));
+}, 20000);
 
 function closeAuthorCard() {
   if (authorCard) authorCard.hidden = true;
@@ -181,13 +248,27 @@ function openAuthorCard(name, photoSrc, anchorEl) {
   document.getElementById('acRole').textContent = info.role;
   document.getElementById('acBio').textContent = info.bio;
   document.getElementById('acPhoto').src = photoSrc;
-  document.getElementById('acRecentPhoto').src = info.recentPhoto || '';
+  const recentPhoto = document.getElementById('acRecentPhoto');
+  if (recentPhoto) {
+    recentPhoto.src = info.recentPhoto || '';
+    recentPhoto.hidden = !info.recentPhoto;
+  }
   document.getElementById('acMsgs').innerHTML = info.messages.map(m => `
     <div class="ac-msg"><span class="ac-from">${escapeHtml(m.from)}</span> <span class="ac-when">${escapeHtml(m.when)}</span><div>${escapeHtml(m.text)}</div></div>
   `).join('');
   document.getElementById('acPosts').innerHTML = posts.length
     ? posts.map(p => `<li><a href="#" data-post="${p.id}">⚔ ${escapeHtml(p.title)}</a></li>`).join('')
     : '<li class="ac-empty">(dar nėra įrašų)</li>';
+
+  let profileStatus = document.getElementById('acStatus');
+  if (!profileStatus) {
+    profileStatus = document.createElement('div');
+    profileStatus.id = 'acStatus';
+    profileStatus.className = 'author-status ac-profile-status';
+    profileStatus.innerHTML = '<span class="author-status-dot" aria-hidden="true"></span><span class="author-status-label"></span>';
+    document.getElementById('acRole').insertAdjacentElement('afterend', profileStatus);
+  }
+  setStatusBadge(profileStatus, authorStatuses.get(name) || getRandomStatus());
 
   const acPosts = document.getElementById('acPosts');
   let activityHeading = document.getElementById('acActivityHeading');
