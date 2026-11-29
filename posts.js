@@ -3243,5 +3243,762 @@ content: "1. GEDIMINO VALDYMAS (1316–1341 M.):\n" +
     "• Tas pats įvykis gali būti nagrinėjamas etikos, civilinės, baudžiamosios ir administracinės atsakomybės tvarka.\n" +
     "• EŽTK taikoma tiesiogiai, o EŽTT jurisprudencija yra svarbi nacionalinių teismų praktikai.\n" +
     "• JAV ir Europos saviraiškos laisvės modeliai skiriasi, todėl jų standartų negalima automatiškai sutapatinti."
+},
+        
+{
+  id: 69,
+  title: "3.1. Žurnalistika kaip viešasis gėris ir visuomenės sargo doktrina",
+  important: true,
+  thumbnail: "https://i.pinimg.com/originals/2c/b0/71/2cb071f5837de63d0b80a12026704518.gif",
+  date: "2026-11-29",
+  author: "media.law",
+  category: "Žurnalistikos etika ir žiniasklaidos teisė",
+  tags: [
+    "Žurnalistika kaip viešasis gėris",
+    "Informacijos laisvė",
+    "Konstitucijos 25 straipsnis",
+    "Konstitucijos 44 straipsnis",
+    "Ketvirtoji valdžia",
+    "Visuomenės sargo doktrina",
+    "EŽTT jurisprudencija",
+    "Žodžio laisvė"
+  ],
+  excerpt: "Žurnalistikos kaip viešojo gėrio samprata, konstitucinis informacijos laisvės pagrindas, ketvirtosios valdžios metafora, EŽTT visuomenės sargo doktrina ir pagrindinės bylos, apibrėžiančios spaudos vaidmenį demokratinėje visuomenėje.",
+  content:
+    "1. ŽURNALISTIKA KAIP VIEŠASIS GĖRIS:\n" +
+    "• Žurnalistika demokratinėje visuomenėje vertinama ne tik kaip komercinė veikla ar individualios saviraiškos forma, bet ir kaip viešasis gėris (angl. public good).\n" +
+    "• Viešasis gėris ekonomikoje pasižymi dviem pagrindinėmis savybėmis.\n" +
+    "• Nekonkurencingumas – informacija, kurią gauna vienas asmuo, nesumažina jos kiekio kitiems asmenims.\n" +
+    "• Neatskiriamumas – sudėtinga neleisti naudotis informacija asmenims, kurie už ją tiesiogiai nesumokėjo.\n" +
+    "• Pavyzdys – žurnalistinis tyrimas, atskleidžiantis korupciją. Jo rezultatais naudojasi visa visuomenė, nors tyrimo finansinius ir darbo kaštus patiria viena redakcija.\n" +
+    "• Dėl šių savybių laisvoji rinka gali sukurti nepakankamą visuomenei reikalingos žurnalistikos kiekį.\n" +
+    "• Tiriamoji žurnalistika dažnai yra nepakankamai finansuojama, nes jos teikiama nauda negali būti parduodama tik tiems, kurie tiesiogiai už ją sumokėjo.\n" +
+    "• Viešojo gėrio samprata pagrindžia viešojo transliuotojo ir žiniasklaidos rėmimo fondų egzistavimą.\n" +
+    "• Pagrindinis teisinis argumentas – žurnalistika saugoma dėl visuomenės teisės žinoti, o ne vien dėl leidėjo ar žurnalisto ekonominių interesų.\n" +
+    "• Jeigu žurnalistika būtų vertinama tik kaip verslas, jos teisinė apsauga priklausytų nuo pelningumo.\n" +
+    "• Klasikinis viešojo gėrio ekonominis pagrindas – P. A. Samuelson 1954 m. darbas „The Pure Theory of Public Expenditure“.\n\n" +
+
+    "2. INFORMACIJOS LAISVĖS KONSTITUCINIS PAGRINDAS:\n" +
+    "• Konstitucinis Teismas 1997 m. vasario 13 d. nutarime suformulavo esminius informacijos laisvės principus.\n" +
+    "• Informacijos laisvė yra sąlyga, būtina demokratijai sukurti ir išsaugoti.\n" +
+    "• Ji yra pamatinis pliuralistinės demokratijos elementas.\n" +
+    "• Laisvas ir visuotinis keitimasis informacija leidžia formuotis ne tik individualioms nuomonėms, bet ir grupinėms pažiūroms bei visos tautos valiai.\n" +
+    "• Šis nutarimas priimtas nagrinėjant alkoholio ir tabako reklamos ribojimus, tačiau jame suformuluota bendra informacijos laisvės doktrina.\n" +
+    "• 2024 m. kovo 14 d. Konstitucinio Teismo išvadoje dėl Stambulo konvencijos pabrėžta, kad tik žmogaus orumą gerbianti valstybė gali būti laikoma iš tikrųjų demokratine.\n" +
+    "• Toje pačioje išvadoje įsitikinimų ir informacijos laisvė įvardyta kaip demokratinės tvarkos pagrindas ir kitų teisių įgyvendinimo prielaida.\n" +
+    "• 2024 m. balandžio 25 d. išvadoje dėl Seimo nario veiksmų informacijos laisvė susieta su atviros, teisingos ir darnios pilietinės visuomenės egzistavimu.\n" +
+    "• Konstitucinis Teismas taip pat pabrėžė viešos demokratinės kontrolės reikšmę, įskaitant apkaltos institutą.\n" +
+    "• Informacijos laisvė ir žmogaus orumas nėra automatiškai priešingos vertybės. Žmogaus orumas yra ir saviraiškos laisvės pagrindas, ir jos riba.\n\n" +
+
+    "3. KONSTITUCIJOS STRAIPSNIAI, REGLAMENTUOJANTYS ŽINIASKLAIDOS LAISVĘ:\n" +
+    "• Konstitucijos 25 straipsnis – žmogus turi teisę turėti savo įsitikinimus ir juos laisvai reikšti, taip pat laisvai gauti ir skleisti informaciją.\n" +
+    "• Konstitucijos 44 straipsnis – masinės informacijos cenzūra draudžiama.\n" +
+    "• Valstybė, politinės partijos ir kitos organizacijos negali monopolizuoti masinės informacijos priemonių.\n" +
+    "• Konstitucijos 5 straipsnis nustato, kad valstybės valdžią vykdo Seimas, Respublikos Prezidentas, Vyriausybė ir Teismas.\n" +
+    "• Žiniasklaida nėra konstitucinė valstybės valdžia teisine prasme.\n" +
+    "• Žiniasklaida neturi valstybės valdžios įgaliojimų, rinkėjų mandato ar valdžios institucijoms būdingų atskaitomybės procedūrų.\n" +
+    "• „Ketvirtosios valdžios“ sąvoka yra metafora, apibūdinanti žiniasklaidos kontrolės ir valdžios stebėjimo funkciją.\n" +
+    "• Žiniasklaidos galia kyla iš informacijos rinkimo, viešinimo ir visuomenės informavimo, o ne iš valstybės suteiktų valdžios įgaliojimų.\n\n" +
+
+    "4. KETVIRTOJI VALDŽIA – METAFOROS KILMĖ:\n" +
+    "• Ketvirtosios valdžios metafora siejama su spaudos vaidmeniu demokratinėje visuomenėje.\n" +
+    "• Thomas Carlyle 1840 m. šią metaforą priskyrė Edmundui Burke'ui.\n" +
+    "• Vis dėlto Burke'o raštuose tokio teiginio nerasta.\n" +
+    "• Oxford English Dictionary šią atribuciją nurodo kaip nepatvirtintą.\n" +
+    "• Tarp galimų metaforos ištakų taip pat minimi H. Brougham (1823–1824 m.) ir T. B. Macaulay (1828 m.).\n" +
+    "• Šis pavyzdys rodo pirminio šaltinio tikrinimo svarbą.\n" +
+    "• Plačiai kartojama citata nebūtinai yra autentiška.\n" +
+    "• Turinio prasme metafora atskleidžia, kad spauda kontroliuoja valdžios institucijas, atskleidžia jų veiksmus ir padeda visuomenei vertinti valdžios veiklą.\n\n" +
+
+    "5. EŽTT „VISUOMENĖS SARGO“ DOKTRINA:\n" +
+    "• Angliškas terminas – public watchdog.\n" +
+    "• Žiniasklaida demokratinėje visuomenėje atlieka visuomenės sargo funkciją.\n" +
+    "• Ji privalo informuoti visuomenę viešojo intereso klausimais.\n" +
+    "• Visuomenė turi teisę ne tik skleisti, bet ir gauti informaciją.\n" +
+    "• Sustiprinta saviraiškos laisvės apsauga grindžiama tuo, kad be informuojančių asmenų visuomenė negalėtų veiksmingai kontroliuoti valdžios ir kitų viešąjį interesą veikiančių subjektų.\n" +
+    "• Ši apsauga siejama su atliekama funkcija, o ne vien su formaliu profesionalaus žurnalisto statusu.\n\n" +
+
+    "6. BYLA THORGEIR THORGEIRSON PRIEŠ ISLANDIJĄ (1992):\n" +
+    "• EŽTT sprendimas priimtas 1992 m. birželio 25 d.\n" +
+    "• Peticijos Nr. 13778/88.\n" +
+    "• Pareiškėjas buvo rašytojas, o ne profesionalus žurnalistas.\n" +
+    "• Jis paskelbė du straipsnius apie policijos smurtą.\n" +
+    "• Už publikacijas pareiškėjas buvo nubaustas už šmeižtą.\n" +
+    "• EŽTT konstatavo Europos žmogaus teisių konvencijos 10 straipsnio pažeidimą.\n" +
+    "• Teismas pripažino, kad spauda atlieka visuomenės sargo vaidmenį.\n" +
+    "• Sustiprinta apsauga taikoma ir neprofesionaliam žurnalistui, jeigu jis dalyvauja visuomenei svarbioje informacinėje veikloje.\n" +
+    "• Viešojo intereso diskusija neapsiriboja vien politiniais klausimais.\n" +
+    "• Policijos smurtas yra viešojo intereso klausimas nepriklausomai nuo to, ar jis susijęs su partine politika.\n\n" +
+
+    "7. BYLA STEEL IR MORRIS PRIEŠ JUNGTINĘ KARALYSTĘ (2005):\n" +
+    "• EŽTT sprendimas priimtas 2005 m. vasario 15 d.\n" +
+    "• Peticijos Nr. 68416/01.\n" +
+    "• Byla dar vadinama McLibel byla.\n" +
+    "• Du aktyvistai platino lankstinukus, kuriuose kritikavo bendrovę „McDonald's“.\n" +
+    "• Jie dalyvavo ilgame civiliniame procese ir neturėjo teisinės pagalbos.\n" +
+    "• EŽTT nustatė Konvencijos 6 ir 10 straipsnių pažeidimus.\n" +
+    "• Teismas pripažino, kad demokratinėje visuomenėje turi būti galimybė veikti ir mažoms, neformalioms informacinėms grupėms.\n" +
+    "• Egzistuoja stiprus viešasis interesas, kad diskusijoje galėtų dalyvauti ne tik pagrindinės žiniasklaidos priemonės.\n" +
+    "• Visuomenės sargo funkciją gali atlikti ir visuomeniniai aktyvistai.\n\n" +
+
+    "8. BYLA MAGYAR HELSINKI BIZOTTSÁG PRIEŠ VENGRIJĄ (2016):\n" +
+    "• EŽTT Didžiosios kolegijos sprendimas priimtas 2016 m. lapkričio 8 d.\n" +
+    "• Peticijos Nr. 18030/11.\n" +
+    "• Teismas išplėtė visuomenės sargo funkciją už tradicinės žiniasklaidos ribų.\n" +
+    "• Viešųjų diskusijų forumų kūrimo funkcija nėra apribota profesionaliais žurnalistais.\n" +
+    "• Visuomenės sargais tam tikromis aplinkybėmis gali būti nevyriausybinės organizacijos, akademikai, viešojo intereso literatūros autoriai, tinklaraštininkai ir populiarūs socialinių tinklų naudotojai.\n" +
+    "• Pagrindinis kriterijus – asmens atliekama funkcija ir jo indėlis į visuomenei reikšmingą diskusiją.\n" +
+    "• Profesinis pažymėjimas ar darbo sutartis nėra vienintelė sąlyga sustiprintai apsaugai gauti.\n\n" +
+
+    "9. ŽURNALISTINIŲ ŠALTINIŲ APSAUGA – GOODWIN BYLA (1996):\n" +
+    "• Goodwin prieš Jungtinę Karalystę.\n" +
+    "• EŽTT sprendimas priimtas 1996 m. kovo 27 d.\n" +
+    "• Peticijos Nr. 17488/90.\n" +
+    "• Žurnalistinių šaltinių apsauga yra viena pagrindinių spaudos laisvės sąlygų.\n" +
+    "• Jeigu šaltiniai bijotų būti atskleisti, jie galėtų atsisakyti teikti informaciją žurnalistams.\n" +
+    "• Dėl to būtų apsunkintas visuomenės informavimas viešojo intereso klausimais.\n" +
+    "• Šaltinių apsauga užtikrina ne asmeninį žurnalisto patogumą, o visuomenės galimybę gauti informaciją.\n" +
+    "• Lietuvos teisėje ši apsauga įtvirtinta Visuomenės informavimo įstatymo 8 straipsnyje.\n" +
+    "• Šaltinį atskleisti gali įpareigoti tik teismas motyvuotu sprendimu.\n" +
+    "• Tam būtina, kad atskleidimo reikalautų ypač reikšmingi visuomenės interesai ir nebūtų kitų priemonių jiems apsaugoti.\n\n" +
+
+    "10. POLITIKŲ KRITIKOS RIBOS – LINGENS BYLA (1986):\n" +
+    "• Lingens prieš Austriją.\n" +
+    "• EŽTT sprendimas priimtas 1986 m. liepos 8 d.\n" +
+    "• Peticijos Nr. 9815/82.\n" +
+    "• Priimtinos kritikos ribos politikų atžvilgiu yra platesnės nei privačių asmenų atžvilgiu.\n" +
+    "• Politikas sąmoningai atsiveria viešam savo žodžių ir veiksmų vertinimui.\n" +
+    "• Viešosios veiklos kritika yra būtina demokratinės kontrolės dalis.\n" +
+    "• Antroji svarbi bylos taisyklė – faktinius teiginius galima įrodyti, o nuomonės tiesos įrodinėjimo reikalauti negalima.\n" +
+    "• Vertinamasis teiginys (angl. value judgement) negali būti vertinamas kaip faktas, kurio tiesą būtina įrodyti.\n" +
+    "• Vis dėlto nuomonė privalo turėti pakankamą faktinį pagrindą.\n" +
+    "• Politiko kritika ir politiko teisė skleisti melagingus teiginius apie kitus asmenis nėra tas pats.\n\n" +
+
+    "11. SĄŽININGOS ŽURNALISTIKOS STANDARTAS – BLADET TROMSØ BYLA (1999):\n" +
+    "• Bladet Tromsø ir Stensaas prieš Norvegiją.\n" +
+    "• EŽTT Didžiosios kolegijos sprendimas priimtas 1999 m. gegužės 20 d.\n" +
+    "• Peticijos Nr. 21980/93.\n" +
+    "• Laikraštis paskelbė oficialios, dar nepaskelbtos inspektoriaus ataskaitos teiginius apie ruonių medžioklės pažeidimus.\n" +
+    "• Vėliau paaiškėjo, kad dalis teiginių buvo neteisingi.\n" +
+    "• EŽTT nustatė Konvencijos 10 straipsnio pažeidimą.\n" +
+    "• Spauda gali remtis oficialia ataskaita ir neprivalo savarankiškai tikrinti absoliučiai kiekvieno joje pateikto teiginio.\n" +
+    "• Klaida savaime nepanaikina saviraiškos laisvės apsaugos.\n" +
+    "• Svarbu, kad žurnalistas veikė sąžiningai, rėmėsi patikimu šaltiniu ir siekė informuoti visuomenę viešojo intereso klausimu.\n" +
+    "• Apsauga kyla iš sąžiningumo ir tinkamos informacijos rinkimo procedūros, o ne vien iš galutinio rezultato.\n" +
+    "• Kuo sunkesnis skelbiamas kaltinimas, tuo tvirtesnio faktinio pagrindo reikia.\n\n" +
+
+    "12. AXEL SPRINGER BYLA (2012): SAVIRAIŠKOS LAISVĖS IR PRIVATUMO DERINIMAS:\n" +
+    "• Axel Springer AG prieš Vokietiją.\n" +
+    "• EŽTT Didžiosios kolegijos sprendimas priimtas 2012 m. vasario 7 d.\n" +
+    "• Peticijos Nr. 39954/08.\n" +
+    "• Byla susijusi su Konvencijos 10 straipsnio saviraiškos laisvės ir 8 straipsnio teisės į privatų gyvenimą konfliktu.\n" +
+    "• Teismas suformulavo šešis pagrindinius derinimo kriterijus:\n" +
+    "1) ar publikacija prisideda prie bendrojo intereso diskusijos;\n" +
+    "2) kiek asmuo žinomas ir kokia publikacijos tema;\n" +
+    "3) koks buvo ankstesnis asmens elgesys;\n" +
+    "4) kaip gauta informacija ir ar ji yra tikra;\n" +
+    "5) publikacijos turinys, forma ir padariniai;\n" +
+    "6) paskirtos sankcijos griežtumas.\n" +
+    "• Kriterijai nėra mechaninis kontrolinis sąrašas.\n" +
+    "• Kiekvienoje byloje gali būti svarbūs skirtingi kriterijai, o jų reikšmė priklauso nuo aplinkybių.\n" +
+    "• Šiuos kriterijus savo praktikoje perėmė ir Lietuvos Aukščiausiasis Teismas.\n\n" +
+
+    "13. EGZAMINUI SVARBIAUSIA:\n" +
+    "• Žurnalistika yra viešasis gėris, nes jos nauda tenka visai visuomenei, o jos kūrimo kaštus dažnai patiria viena redakcija.\n" +
+    "• Konstitucinis Teismas informacijos laisvę laiko būtina demokratijos egzistavimo sąlyga.\n" +
+    "• Konstitucijos 25 straipsnis saugo įsitikinimų ir informacijos laisvę, o 44 straipsnis draudžia cenzūrą ir informacijos monopolizavimą.\n" +
+    "• Žiniasklaida nėra ketvirtoji valdžia teisine prasme – tai demokratinės kontrolės metafora.\n" +
+    "• EŽTT visuomenės sargo doktrina apsaugo ne tik profesionalius žurnalistus, bet ir kitus viešojo intereso informacijos skleidėjus.\n" +
+    "• Goodwin byla pagrindžia žurnalistinių šaltinių apsaugos svarbą.\n" +
+    "• Lingens byloje nustatyta, kad politikai turi toleruoti platesnę kritiką, o nuomonės tiesos įrodinėti nereikia, tačiau jai būtinas faktinis pagrindas.\n" +
+    "• Bladet Tromsø byloje pripažinta, kad sąžiningai veikiantis žurnalistas gali būti apsaugotas net ir paskelbęs vėliau neteisinga pripažintą informaciją.\n" +
+    "• Axel Springer kriterijai padeda suderinti saviraiškos laisvę ir teisę į privatų gyvenimą."
+},
+
+{
+  id: 70,
+  title: "3.2. Žurnalisto teisinis statusas, privilegijos ir profesinės pareigos",
+  important: true,
+  thumbnail: "https://i.pinimg.com/originals/2c/b0/71/2cb071f5837de63d0b80a12026704518.gif",
+  date: "2026-11-29",
+  author: "media.law",
+  category: "Žurnalistikos etika ir žiniasklaidos teisė",
+  tags: [
+    "Žurnalisto statusas",
+    "VIĮ 2 straipsnis",
+    "ESTT Buivids byla",
+    "Žurnalisto privilegijos",
+    "VIĮ 6 straipsnis",
+    "VIĮ 8 straipsnis",
+    "Informacijos šaltinių apsauga",
+    "Profesinės pareigos",
+    "JAV pirmoji pataisa"
+  ],
+  excerpt: "Žurnalisto sąvoka Lietuvos ir Europos Sąjungos teisėje, funkcinis žurnalistikos kriterijus, teisinės privilegijos, informacijos šaltinių apsauga, profesinės pareigos ir JAV bei Europos žiniasklaidos apsaugos modelių palyginimas.",
+  content:
+    "1. ŽURNALISTO SĄVOKA PAGAL LIETUVOS TEISĘ:\n" +
+    "• Visuomenės informavimo įstatymo 2 straipsnio 87 dalis apibrėžia žurnalistą kaip fizinį asmenį, kuris profesionaliai renka, rengia ir teikia medžiagą viešosios informacijos rengėjui ir (ar) skleidėjui pagal sutartį su juo ir (ar) yra žurnalistų profesinės organizacijos narys.\n" +
+    "• Apibrėžtis remiasi profesinės veiklos, sutartinių santykių arba narystės profesinėje organizacijoje kriterijais.\n" +
+    "• Dėl tokio reguliavimo kyla problema – nepriklausomas tinklaraštininkas, aktyvistas ar pilietis, filmuojantis viešą įvykį, gali nepatekti į formalią žurnalisto sąvoką.\n" +
+    "• Tačiau EŽTT saviraiškos laisvės apsaugą sieja su atliekama funkcija, o ne vien su profesiniu statusu.\n" +
+    "• Todėl būtina atskirti žurnalisto statusą pagal VIĮ ir teisę į Konvencijos 10 straipsnio apsaugą.\n" +
+    "• Asmuo gali neatitikti VIĮ žurnalisto apibrėžties, bet jo veikla vis tiek gali būti saugoma pagal EŽTK.\n\n" +
+
+    "2. FUNKCINIS POŽIŪRIS – ESTT BYLA C-345/17 BUIVIDS (2019):\n" +
+    "• ESTT sprendimas priimtas 2019 m. vasario 14 d.\n" +
+    "• Latvijos pilietis nufilmavo policijos pareigūnus policijos nuovadoje ir vaizdo įrašą paskelbė „YouTube“.\n" +
+    "• Duomenų apsaugos institucija tokį veiksmą vertino kaip galimai neteisėtą asmens duomenų tvarkymą.\n" +
+    "• ESTT išaiškino, kad žurnalistikos veikla yra tokia veikla, kurios tikslas – bet kokiu perdavimo būdu skleisti visuomenei informaciją, nuomones ar idėjas.\n" +
+    "• Žurnalistikos veikla nepriklauso vien nuo profesionalaus žurnalisto statuso.\n" +
+    "• Asmuo neprivalo turėti žurnalisto pažymėjimo ar darbo sutarties, kad jo veikla galėtų būti laikoma žurnalistine.\n" +
+    "• Esminis kriterijus yra veiklos tikslas – informacijos, nuomonių ar idėjų skleidimas visuomenei.\n" +
+    "• Tačiau ne kiekvienas filmavimas ir vaizdo įrašo paskelbimas automatiškai laikomas žurnalistika.\n" +
+    "• Nacionalinis teismas turi nustatyti, ar konkrečiu atveju asmens veiklos tikslas buvo informuoti visuomenę.\n" +
+    "• Byla kilo dėl Direktyvos 95/46/EB 9 straipsnio, o šiuolaikinis atitinkamas reguliavimas siejamas su BDAR 85 straipsniu.\n\n" +
+
+    "3. ŽURNALISTO TEISINĖS PRIVILEGIJOS PAGAL VIĮ:\n" +
+    "• Žurnalisto privilegijos nėra vien profesinės lengvatos – jos skirtos užtikrinti veiksmingą visuomenės informavimą.\n" +
+    "• VIĮ 6 straipsnio 4 dalis – teisė gauti informaciją per vieną darbo dieną, o kai reikia sukaupti papildomus duomenis, per vieną savaitę.\n" +
+    "• VIĮ 6 straipsnio 8 dalis – teisė neatlygintinai gauti duomenis iš registrų ir valstybės informacinių sistemų.\n" +
+    "• VIĮ 6 straipsnio 9 dalis – teisė gauti juridinių asmenų dalyvių ir naudos gavėjų duomenis.\n" +
+    "• VIĮ 8 straipsnio 1–2 dalys – teisė neatskleisti informacijos šaltinio.\n" +
+    "• VIĮ 8 straipsnio 3 dalis – speciali kratos ir poėmio tvarka, kai dalyvauja žurnalistų organizacijų atstovas.\n" +
+    "• VIĮ 54 straipsnio 1 dalis – septyni atvejai, kai rengėjui ir skleidėjui netaikoma redakcinė atsakomybė už tam tikros informacijos paskelbimą, jeigu įvykdomos įstatymo sąlygos.\n" +
+    "• BDAR 85 straipsnis – numato asmens duomenų apsaugos ir žurnalistikos tikslų derinimą bei atitinkamas išimtis.\n\n" +
+
+    "4. NEATLYGINTINO DUOMENŲ GAVIMO PRIVILEGIJOS SĄLYGOS:\n" +
+    "• VIĮ 6 straipsnio 8 dalyje įtvirtinta privilegija nėra absoliuti.\n" +
+    "• Ji gali būti netaikoma, jeigu viešosios informacijos rengėjas per paskutinius metus padarė daugiau nei du VIĮ 19 straipsnio pažeidimus.\n" +
+    "• Ji taip pat gali būti netaikoma, jeigu rengėjas buvo pripažintas nesilaikančiu profesinės etikos.\n" +
+    "• Šis reguliavimas susieja privilegijų turėjimą su profesinės etikos laikymusi.\n" +
+    "• Visuomenės informavimo etikos komisijos sprendimas dėl etikos nesilaikymo gali turėti ne tik reputacinių, bet ir tiesioginių teisinių padarinių redakcijos veiklai.\n" +
+    "• Ši nuostata siejama su 2021 m. įstatymu Nr. XIV-240.\n\n" +
+
+    "5. ŽURNALISTINIŲ ŠALTINIŲ APSAUGA:\n" +
+    "• Žurnalistas turi teisę neatskleisti informacijos šaltinio tapatybės.\n" +
+    "• Šaltinių apsauga yra būtina laisvos žiniasklaidos veikimo sąlyga.\n" +
+    "• Šaltinis turi galėti suteikti visuomenei svarbią informaciją nebijodamas automatinio savo tapatybės atskleidimo.\n" +
+    "• VIĮ 8 straipsnis nustato, kad šaltinį atskleisti gali įpareigoti tik teismas motyvuotu sprendimu.\n" +
+    "• Atsklei­dimas galimas tik tada, kai to būtinai reikalauja ypač reikšmingi visuomenės interesai ir nėra kitų priemonių šiems interesams apsaugoti.\n" +
+    "• Šaltinio apsauga yra ne tik žurnalisto teisė, bet ir pareiga šaltiniui bei visuomenei.\n" +
+    "• Goodwin prieš Jungtinę Karalystę (1996) byloje EŽTT pabrėžė, kad šaltinių apsaugos nebuvimas galėtų atgrasyti informacijos teikėjus ir sužlugdyti spaudos visuomenės sargo funkciją.\n\n" +
+
+    "6. ŽURNALISTO PRIVILEGIJŲ KAINA – PROFESINĖS PAREIGOS:\n" +
+    "• Sustiprinta saviraiškos laisvės apsauga nėra besąlyginė.\n" +
+    "• EŽTT pabrėžia, kad žurnalistas turi veikti sąžiningai.\n" +
+    "• Informacija turi būti grindžiama tiksliais faktais.\n" +
+    "• Žurnalistas privalo siekti patikimos ir tikslios informacijos pateikimo.\n" +
+    "• Privaloma laikytis žurnalistų profesinės etikos.\n" +
+    "• Kuo sunkesnis kaltinimas, tuo griežtesni faktinio pagrindo ir patikrinimo reikalavimai.\n" +
+    "• Žurnalistas turi įvertinti šaltinio patikimumą ir informacijos gavimo būdą.\n" +
+    "• Žurnalistas turi atsižvelgti į asmens teisę pateikti savo poziciją.\n\n" +
+
+    "7. KAI ŽURNALISTAS PERDUODA KITŲ ASMENŲ ŽODŽIUS:\n" +
+    "• Žurnalistas neprivalo sistemingai atsiriboti nuo kiekvieno pašnekovo pasisakymo.\n" +
+    "• Vien faktas, kad publikacijoje perteikiama kito asmens nuomonė, savaime nereiškia žurnalisto atsakomybės.\n" +
+    "• Tačiau jeigu žurnalistas pašnekovo kaltinimus priima kaip savo ir juos pateikia kaip pagrįstus faktus, jam gali kilti atsakomybė už jų teisingumą.\n" +
+    "• Svarbu atskirti neutralų kito asmens pasisakymo perteikimą nuo aktyvaus jo palaikymo ar sustiprinimo.\n" +
+    "• Redakcija negali sąmoningai skelbti žinomai neteisingos informacijos ir teisintis tuo, kad ją pasakė pašnekovas.\n" +
+    "• Šios taisyklės svarbios vertinant redakcinę atsakomybę pagal VIĮ.\n\n" +
+
+    "8. AUDIOVIZUALINĖS ŽINIASKLAIDOS YPATUMAI:\n" +
+    "• Audiovizualinė žiniasklaida informaciją perduoda greitai ir daro stipresnį poveikį auditorijai.\n" +
+    "• Vaizdas ir garsas gali sustiprinti neigiamą įspūdį apie konkretų asmenį.\n" +
+    "• Todėl audiovizualinei žiniasklaidai gali būti keliami aukštesni rūpestingumo reikalavimai.\n" +
+    "• Vertinant televizijos reportažą svarbu atsižvelgti ne tik į ištartus žodžius, bet ir į vaizdus, montažą, antraštes, komentarus bei bendrą pateikimo kontekstą.\n" +
+    "• Šis principas siejamas su EŽTT byla Jersild prieš Daniją (1994).\n" +
+    "• Kiti paskaitoje nurodyti sprendimai: Bergens Tidende ir kiti prieš Norvegiją (2000), McVicar prieš Jungtinę Karalystę (2002), Fressoz ir Roire prieš Prancūziją (1999), Radio France ir kiti prieš Prancūziją (2008).\n\n" +
+
+    "9. JAV MODELIS – PIRMOSIOS KONSTITUCIJOS PATAISOS APSAUGA:\n" +
+    "• JAV Konstitucijos pirmoji pataisa yra vienas svarbiausių spaudos ir saviraiškos laisvės apsaugos šaltinių.\n" +
+    "• JAV Aukščiausiasis Teismas yra suformavęs labai stiprią apsaugą nuo išankstinio publikacijų draudimo.\n" +
+    "• JAV modelis pasižymi griežta išankstinio draudimo prezumpcija.\n\n" +
+
+    "10. NEAR PRIEŠ MINNESOTA (1931):\n" +
+    "• JAV Aukščiausiojo Teismo byla Nr. 283 U.S. 697.\n" +
+    "• Teismas pripažino antikonstituciniu įstatymą, leidusį uždrausti piktavališkus, šmeižikiškus ar skandalingus laikraščius.\n" +
+    "• Išankstinis publikacijos draudimas paprastai prieštarauja Pirmosios pataisos apsaugai.\n" +
+    "• Sprendimas priimtas 5:4 balsais.\n\n" +
+
+    "11. NEW YORK TIMES CO. PRIEŠ JUNGTINES VALSTIJAS (1971):\n" +
+    "• Byla dar vadinama Pentagono dokumentų byla.\n" +
+    "• JAV Aukščiausiojo Teismo byla Nr. 403 U.S. 713.\n" +
+    "• JAV vyriausybė siekė uždrausti laikraščiams skelbti slaptus dokumentus, remdamasi nacionalinio saugumo argumentais.\n" +
+    "• Vyriausybė nesugebėjo įveikti itin didelės įrodinėjimo naštos, reikalingos išankstiniam publikavimo draudimui.\n" +
+    "• Teisėjas H. Blackas pabrėžė, kad tik laisva ir nevaržoma spauda gali veiksmingai atskleisti valdžios apgaulę.\n" +
+    "• Sprendimas priimtas 6:3 per curiam.\n\n" +
+
+    "12. NEW YORK TIMES CO. PRIEŠ SULLIVAN (1964): ACTUAL MALICE:\n" +
+    "• JAV Aukščiausiojo Teismo byla Nr. 376 U.S. 254.\n" +
+    "• Byloje suformuluotas actual malice standartas.\n" +
+    "• Valstybės pareigūnas, pareiškęs ieškinį dėl reputaciją pažeidžiančio teiginio, turi įrodyti, kad informacija paskelbta žinant jos melagingumą arba neatsargiai nepaisant, ar ji teisinga.\n" +
+    "• Tai aukštas įrodinėjimo standartas, skirtas apsaugoti viešą diskusiją nuo nepagrįstų ieškinių.\n" +
+    "• Teismas pabrėžė, kad diskusijos viešais klausimais turi būti nevaržomos, tvirtos ir plačios.\n" +
+    "• Actual malice nėra paprastas nesutikimas su politiku ar jo kritika – būtina įrodyti nurodytą subjektyvų santykį su informacijos neteisingumu.\n\n" +
+
+    "13. JAV IR LIETUVOS ĮRODINĖJIMO NAŠTOS SKIRTUMAI:\n" +
+    "• JAV pagal Sullivan doktriną viešasis pareigūnas turi įrodyti actual malice, kai taikomas šis standartas.\n" +
+    "• Lietuvoje CK 2.24 straipsnio 1 dalis nustato kitokį civilinės atsakomybės modelį.\n" +
+    "• Pagal Lietuvos teisę paskleisti duomenys preziumuojami neatitinkančiais tikrovės, o atsakovas turi įrodyti priešingai.\n" +
+    "• JAV modelis stipriau saugo viešą diskusiją perkeldamas didelę įrodinėjimo naštą ieškovui.\n" +
+    "• Lietuvos modelis remiasi tikrovės neatitinkančių duomenų prezumpcija ir atsakovo pareiga ją paneigti.\n" +
+    "• JAV teisės doktrina negali būti automatiškai taikoma Lietuvos teismuose.\n\n" +
+
+    "14. BRANZBURG PRIEŠ HAYES (1972):\n" +
+    "• JAV Aukščiausiojo Teismo byla Nr. 408 U.S. 665.\n" +
+    "• Teismas nusprendė, kad Pirmoji pataisa nesuteikia žurnalistui bendros teisės atsisakyti liudyti didžiajai prisiekusiųjų žiuri.\n" +
+    "• Sprendimas priimtas 5:4 balsais.\n" +
+    "• Teisėjo L. Powello atskiroji nuomonė tapo svarbiu pagrindu valstijų lygmens šaltinių apsaugos įstatymams, vadinamiems shield laws.\n\n" +
+
+    "15. RICHMOND NEWSPAPERS PRIEŠ VIRGINIJĄ (1980):\n" +
+    "• JAV Aukščiausiojo Teismo byla Nr. 448 U.S. 555.\n" +
+    "• Teismas pripažino, kad baudžiamasis procesas paprastai turi būti atviras visuomenei ir spaudai.\n" +
+    "• Tai suteikia ribotą teisę gauti informaciją apie teismo procesus.\n" +
+    "• Tačiau tai nėra bendra teisė rinkti bet kokią informaciją.\n" +
+    "• JAV federaliniu lygmeniu nėra bendros šaltinių apsaugos garantijos, analogiškos Lietuvos VIĮ 8 straipsniui.\n\n" +
+
+    "16. EUROPOS IR JAV MODELIO PALYGINIMAS:\n" +
+    "• Abiejose sistemose spauda saugoma dėl visuomenės teisės žinoti, o ne vien dėl žurnalistų interesų.\n" +
+    "• Abiejose sistemose politinė kalba turi itin didelę apsaugą.\n" +
+    "• Abiejose sistemose saviraiškos laisvė nėra absoliuti.\n" +
+    "• EŽTT modelis remiasi proporcingumo testu, konkuruojančių teisių derinimu ir privataus gyvenimo bei orumo apsauga.\n" +
+    "• JAV modelis pasižymi labai stipria išankstinio draudimo prezumpcija ir specialiais reputacijos ginčų įrodinėjimo standartais.\n" +
+    "• Europoje itin svarbi šaltinių apsauga.\n" +
+    "• JAV federaliniu lygmeniu šaltinių apsauga nėra tokia plati.\n" +
+    "• Lietuva taiko EŽTT modelį ir jo suformuotus kriterijus.\n\n" +
+
+    "17. EGZAMINUI SVARBIAUSIA:\n" +
+    "• VIĮ 2 straipsnio 87 dalyje įtvirtinta formali žurnalisto sąvoka.\n" +
+    "• EŽTT ir ESTT žurnalistikos apsaugą sieja su funkcija, o ne vien su profesiniu statusu.\n" +
+    "• Buivids byloje žurnalistikos veikla apibrėžta kaip informacijos, nuomonių ar idėjų skleidimas visuomenei bet kokiu perdavimo būdu.\n" +
+    "• Žurnalistas turi teisę gauti informaciją, naudotis registrų duomenimis ir saugoti informacijos šaltinį.\n" +
+    "• VIĮ 8 straipsnyje įtvirtinta šaltinių apsauga nėra absoliuti – išimtiniais atvejais šaltinį atskleisti gali įpareigoti teismas.\n" +
+    "• Sustiprinta žurnalistinė apsauga susijusi su pareiga veikti sąžiningai ir tikrinti informaciją.\n" +
+    "• Perduodamas pašnekovo žodžius žurnalistas ne visada turi nuo jų atsiriboti, tačiau negali sąmoningai palaikyti žinomai neteisingų kaltinimų.\n" +
+    "• JAV modelis remiasi Pirmosios pataisos apsauga ir actual malice standartu.\n" +
+    "• Europos modelis remiasi proporcingumo ir konkuruojančių teisių derinimo principu."
+},
+
+{
+  id: 71,
+  title: "3.3. Žiniasklaidos teisinė atsakomybė ir redakcinės atsakomybės reguliavimas",
+  important: true,
+  thumbnail: "https://i.pinimg.com/originals/2c/b0/71/2cb071f5837de63d0b80a12026704518.gif",
+  date: "2026-11-29",
+  author: "media.law",
+  category: "Žurnalistikos etika ir žiniasklaidos teisė",
+  tags: [
+    "Redakcinė atsakomybė",
+    "VIĮ 51 straipsnis",
+    "VIĮ 52 straipsnis",
+    "VIĮ 54 straipsnis",
+    "Viešosios informacijos rengėjas",
+    "Etikos kodeksas",
+    "Informacijos šaltiniai",
+    "Žiniasklaidos atsakomybė"
+  ],
+  excerpt: "Viešosios informacijos rengėjų ir skleidėjų atsakomybė, redakcinės atsakomybės samprata, VIĮ 51, 52 ir 54 straipsnių taikymas, atsakomybės išimtys ir etikos kodekso reikšmė teisiniam sąžiningumo vertinimui.",
+  content:
+    "1. VISUOMENĖS INFORMAVIMO ĮSTATYMO 51 STRAIPSNIS – ATSAKOMYBĖ:\n" +
+    "• VIĮ 51 straipsnis nustato atsakomybę už viešosios informacijos rengimą ir platinimo tvarkos pažeidimus.\n" +
+    "• Už viešosios informacijos rengimą ir platinimo tvarkos pažeidimus atsako viešosios informacijos rengėjas arba skleidėjas.\n" +
+    "• Už informacinės visuomenės informavimo priemonės turinį atsako jos valdytojas.\n" +
+    "• Teisiškai svarbu nustatyti, kas konkrečiai rengė, kontroliavo ir skleidė informaciją.\n" +
+    "• Atsakomybė nebūtinai tenka vien individualiam žurnalistui – ji gali kilti juridiniam asmeniui ar priemonės valdytojui.\n\n" +
+
+    "2. VIĮ 52 STRAIPSNIS – VEIKLOS SUSTABDYMAS:\n" +
+    "• VIĮ 52 straipsnis reglamentuoja galimybę laikinai sustabdyti viešosios informacijos rengėjo ar skleidėjo veiklą.\n" +
+    "• Inspektoriaus prašymu Vilniaus apygardos administracinis teismas gali sustabdyti veiklą iki 3 mėnesių.\n" +
+    "• Ši priemonė galima tik esant akivaizdžiam, rimtam ir sunkiam VIĮ 19 straipsnio 1 dalies reikalavimų pažeidimui.\n" +
+    "• Taip pat turi būti anksčiau taikytos poveikio priemonės ir pranešta apie ketinimus sustabdyti veiklą.\n" +
+    "• Tai kraštutinė priemonė, o ne laisvai pasirenkama administracinė sankcija.\n" +
+    "• Įstatyme numatytos sąlygos yra kumuliatyvios – turi būti įvykdytos kartu.\n\n" +
+
+    "3. REDAKCINĖS ATSAKOMYBĖS SĄVOKA:\n" +
+    "• VIĮ 2 straipsnio 51 dalyje redakcinė atsakomybė apibrėžiama kaip viešosios informacijos rengėjui ir (ar) skleidėjui tenkanti atsakomybė už informacijos kontrolę ją rengiant, ruošiant skleisti ir skleidžiant visuomenei.\n" +
+    "• Redakcinė atsakomybė yra atsakomybė už kontrolę, o ne vien už autorystę.\n" +
+    "• Ji apima visą informacijos skelbimo procesą.\n" +
+    "• Pirmasis etapas – informacijos rengimas.\n" +
+    "• Antrasis etapas – informacijos paruošimas skleisti.\n" +
+    "• Trečiasis etapas – informacijos skleidimas visuomenei.\n" +
+    "• Redakcija turi pareigą kontroliuoti skelbiamo turinio atitiktį įstatymų reikalavimams.\n" +
+    "• Redakcinė atsakomybė netaikoma retransliuotojui ir dalijimosi vaizdo medžiaga platformos paslaugos teikėjui.\n" +
+    "• Sąvokos numeracija pasikeitė 2023 m. balandžio 25 d. įstatymu Nr. XIV-1904.\n" +
+    "• Ankstesnėse nutartyse ši sąvoka gali būti nurodoma kaip VIĮ 2 straipsnio 50 dalis.\n\n" +
+
+    "4. VIĮ 54 STRAIPSNIS – REDAKCINĖS ATSAKOMYBĖS IŠIMTYS:\n" +
+    "• VIĮ 54 straipsnio 1 dalis nustato septynis atvejus, kai viešosios informacijos rengėjas ir skleidėjas gali neatsakyti už tikrovės neatitinkančios informacijos paskelbimą.\n" +
+    "• Bendra visų septynių atvejų sąlyga – turi būti nurodytas informacijos šaltinis.\n" +
+    "• 1 atvejis – informacija pateikta oficialiuose ar viešai paskelbtuose dokumentuose.\n" +
+    "• 2 atvejis – informacija viešai pasakyta per atvirus posėdžius, spaudos konferencijas ar mitingus, jeigu teiginiai neiškraipyti.\n" +
+    "• 3 atvejis – informacija anksčiau paskelbta kitose visuomenės informavimo priemonėse ir nėra paneigta.\n" +
+    "• 4 atvejis – informacija paskelbta tiesioginėse programose arba naudotojų, nesusijusių su rengėju.\n" +
+    "• 5 atvejis – informacija pateikta ne paties rengėjo parengtoje rinkimų programoje.\n" +
+    "• 6 atvejis – informacija pateikta neanoniminiuose reklaminiuose skelbimuose.\n" +
+    "• 7 atvejis – informacija pateikta kaip nuomonė, komentaras ar vertinimas.\n" +
+    "• VIĮ 54 straipsnio 2 dalis nustato, kad šiais atvejais už tikrovės neatitinkančios informacijos paskelbimą atsako tas, kas pirmas tokią informaciją paskleidė.\n" +
+    "• Atsakomybė savaime neišnyksta – ji tam tikrais atvejais perkeliama pirminiam informacijos skleidėjui.\n\n" +
+
+    "5. VIĮ 54 STRAIPSNIO 1 DALIES 7 PUNKTAS – NUOMONĖS IŠIMTIS:\n" +
+    "• Pagal 7 punktą redakcinė atsakomybė gali būti netaikoma, kai informacija pateikiama kaip nuomonė, komentaras ar vertinimas.\n" +
+    "• Tačiau ši nuostata nėra automatinis skydas nuo atsakomybės.\n" +
+    "• Vien informacijos įvardijimas nuomone nereiškia, kad jos skleidimas visada teisėtas.\n" +
+    "• Nuomonė gali pažeisti asmens garbę ir orumą, jeigu yra nesąžininga, įžeidžianti ir neturi pakankamo faktinio pagrindo.\n" +
+    "• Redakcija turi įvertinti nuomonės turinį, jos faktinį pagrindą ir pateikimo aplinkybes.\n" +
+    "• Jeigu redakcija žino, kad pašnekovo nuomonė grindžiama neteisingais duomenimis, negali automatiškai remtis 7 punktu.\n" +
+    "• Saviraiškos laisve negalima piktnaudžiauti siekiant ne informuoti visuomenę, o kitų tikslų.\n" +
+    "• Šios nuostatos taikymas išsamiai išaiškintas LAT 2024 m. sausio 18 d. nutartyje Nr. e3K-3-61-823/2024.\n\n" +
+
+    "6. VISUOMENĖS INFORMAVIMO ETIKOS KODEKSO REIKŠMĖ:\n" +
+    "• Profesinės etikos normos yra reikšmingos vertinant žurnalisto ir redakcijos sąžiningumą.\n" +
+    "• Etikos kodekso 9 straipsnis nustato, kad žurnalistas, prašydamas informacijos, turi prisistatyti vardu ir pavarde bei nurodyti atstovaujamą visuomenės informavimo priemonę.\n" +
+    "• Žurnalistas turi įspėti, kad jo pokalbio metu gauti žodžiai gali būti paskelbti.\n" +
+    "• Jeigu pokalbis įrašomas, asmuo apie tai turi būti informuotas.\n" +
+    "• Etikos kodekso 14 straipsnis reglamentuoja informacijos šaltinio nurodymą ir apsaugą.\n" +
+    "• Jeigu šaltinis prašo likti neįvardytas, jo tapatybė negali būti atskleista.\n" +
+    "• Tokiu atveju žurnalistas prisiima atsakomybę už skelbiamos informacijos patikimumą.\n" +
+    "• Etikos pažeidimas savaime nereiškia, kad veiksmai automatiškai yra neteisėti civilinės atsakomybės prasme.\n" +
+    "• Vis dėlto etikos pažeidimas gali būti vienas iš įrodymų, vertinamų nustatant, ar žurnalistas veikė sąžiningai.\n" +
+    "• Etikos nesilaikymas taip pat gali lemti tam tikrų VIĮ numatytų privilegijų netekimą.\n\n" +
+
+    "7. ETIKOS PAŽEIDIMO IR TEISINĖS ATSAKOMYBĖS SANTYKIS:\n" +
+    "• Profesinės etikos atsakomybė ir teisinė atsakomybė yra skirtingos sistemos.\n" +
+    "• Visuomenės informavimo etikos komisija vertina profesinės etikos laikymąsi.\n" +
+    "• Civilinis teismas vertina civilinės atsakomybės sąlygas ir sprendžia dėl žalos atlyginimo.\n" +
+    "• Etikos institucijos sprendimas savaime neįrodo visų civilinės atsakomybės sąlygų.\n" +
+    "• Tačiau teismas gali vertinti etikos komisijos nustatytas aplinkybes kartu su kitais įrodymais.\n" +
+    "• Lygiai taip pat civilinio ieškinio atmetimas savaime nereiškia, kad profesinės etikos pažeidimo nebuvo.\n" +
+    "• Vienas įvykis gali būti nagrinėjamas keliuose teisiniuose ir profesiniuose forumuose.\n\n" +
+
+    "8. INFORMACIJOS ŠALTINIO NURODYMO REIKŠMĖ:\n" +
+    "• VIĮ 54 straipsnyje nustatytoms atsakomybės išimtims būtinas informacijos šaltinio nurodymas.\n" +
+    "• Žurnalistas turi aiškiai atskirti savo teiginius nuo pašnekovo teiginių.\n" +
+    "• Informacijos šaltinio nurodymas nėra vien formalumas – jis leidžia įvertinti informacijos kilmę ir patikimumą.\n" +
+    "• Jeigu žurnalistas naudojasi neįvardytu šaltiniu, jam tenka didesnė atsakomybė už informacijos patikimumą.\n" +
+    "• Negalima sąmoningai iškraipyti šaltinio pateiktų duomenų ar pateikti jų taip, kad auditorija būtų suklaidinta.\n\n" +
+
+    "9. REDAKCIJOS KONTROLĖ PRIEŠ PUBLIKAVIMĄ:\n" +
+    "• Redakcija turi patikrinti, ar skelbiami teiginiai atitinka tikrovę.\n" +
+    "• Būtina atskirti faktinius teiginius nuo nuomonių.\n" +
+    "• Reikia patikrinti, ar nuomonė turi pakankamą faktinį pagrindą.\n" +
+    "• Reikia įvertinti, ar turima duomenų, paneigiančių pašnekovo teiginius.\n" +
+    "• Būtina įvertinti šaltinio patikimumą ir informacijos gavimo būdą.\n" +
+    "• Reikia suteikti kritikuojamam asmeniui realią galimybę pateikti savo poziciją.\n" +
+    "• Svarbu įvertinti, ar asmens vardas ir nuotrauka iš tiesų reikalingi viešajam interesui.\n" +
+    "• Reikia įvertinti, ar laidos vedėjai arba žurnalistai neperėmė pašnekovo kaltinimų kaip savo teiginių.\n" +
+    "• Būtina įvertinti, ar buvo reali skubos priežastis informaciją paskelbti nedelsiant.\n\n" +
+
+    "10. EGZAMINUI SVARBIAUSIA:\n" +
+    "• VIĮ 51 straipsnis nustato, kas atsako už viešosios informacijos rengimą ir platinimo tvarkos pažeidimus.\n" +
+    "• VIĮ 52 straipsnis leidžia kraštutiniu atveju sustabdyti veiklą iki 3 mėnesių, tačiau tik esant visoms įstatyme nustatytoms sąlygoms.\n" +
+    "• Redakcinė atsakomybė pagal VIĮ 2 straipsnio 51 dalį yra atsakomybė už informacijos kontrolę, o ne vien jos autorystę.\n" +
+    "• VIĮ 54 straipsnio 1 dalyje nustatytos septynios redakcinės atsakomybės išimtys.\n" +
+    "• Visoms septynioms išimtims būtina nurodyti informacijos šaltinį.\n" +
+    "• 54 straipsnio 1 dalies 7 punktas nėra automatinis skydas nuomonei.\n" +
+    "• Nesąžininga, įžeidžianti ir faktinio pagrindo neturinti nuomonė gali sukelti atsakomybę.\n" +
+    "• Etikos pažeidimas savaime nereiškia civilinės atsakomybės, tačiau gali būti svarbus sąžiningumo vertinimo įrodymas.\n" +
+    "• Redakcija atsako už savo kontrolės pareigą ir negali visos atsakomybės perkelti pašnekovui."
+},
+
+{
+  id: 71,
+  title: "3.3. Žiniasklaidos teisinė atsakomybė ir redakcinės atsakomybės reguliavimas",
+  important: true,
+  thumbnail: "https://i.pinimg.com/originals/2c/b0/71/2cb071f5837de63d0b80a12026704518.gif",
+  date: "2026-11-29",
+  author: "media.law",
+  category: "Žurnalistikos etika ir žiniasklaidos teisė",
+  tags: [
+    "Redakcinė atsakomybė",
+    "VIĮ 51 straipsnis",
+    "VIĮ 52 straipsnis",
+    "VIĮ 54 straipsnis",
+    "Viešosios informacijos rengėjas",
+    "Etikos kodeksas",
+    "Informacijos šaltiniai",
+    "Žiniasklaidos atsakomybė"
+  ],
+  excerpt: "Viešosios informacijos rengėjų ir skleidėjų atsakomybė, redakcinės atsakomybės samprata, VIĮ 51, 52 ir 54 straipsnių taikymas, atsakomybės išimtys ir etikos kodekso reikšmė teisiniam sąžiningumo vertinimui.",
+  content:
+    "1. VISUOMENĖS INFORMAVIMO ĮSTATYMO 51 STRAIPSNIS – ATSAKOMYBĖ:\n" +
+    "• VIĮ 51 straipsnis nustato atsakomybę už viešosios informacijos rengimą ir platinimo tvarkos pažeidimus.\n" +
+    "• Už viešosios informacijos rengimą ir platinimo tvarkos pažeidimus atsako viešosios informacijos rengėjas arba skleidėjas.\n" +
+    "• Už informacinės visuomenės informavimo priemonės turinį atsako jos valdytojas.\n" +
+    "• Teisiškai svarbu nustatyti, kas konkrečiai rengė, kontroliavo ir skleidė informaciją.\n" +
+    "• Atsakomybė nebūtinai tenka vien individualiam žurnalistui – ji gali kilti juridiniam asmeniui ar priemonės valdytojui.\n\n" +
+
+    "2. VIĮ 52 STRAIPSNIS – VEIKLOS SUSTABDYMAS:\n" +
+    "• VIĮ 52 straipsnis reglamentuoja galimybę laikinai sustabdyti viešosios informacijos rengėjo ar skleidėjo veiklą.\n" +
+    "• Inspektoriaus prašymu Vilniaus apygardos administracinis teismas gali sustabdyti veiklą iki 3 mėnesių.\n" +
+    "• Ši priemonė galima tik esant akivaizdžiam, rimtam ir sunkiam VIĮ 19 straipsnio 1 dalies reikalavimų pažeidimui.\n" +
+    "• Taip pat turi būti anksčiau taikytos poveikio priemonės ir pranešta apie ketinimus sustabdyti veiklą.\n" +
+    "• Tai kraštutinė priemonė, o ne laisvai pasirenkama administracinė sankcija.\n" +
+    "• Įstatyme numatytos sąlygos yra kumuliatyvios – turi būti įvykdytos kartu.\n\n" +
+
+    "3. REDAKCINĖS ATSAKOMYBĖS SĄVOKA:\n" +
+    "• VIĮ 2 straipsnio 51 dalyje redakcinė atsakomybė apibrėžiama kaip viešosios informacijos rengėjui ir (ar) skleidėjui tenkanti atsakomybė už informacijos kontrolę ją rengiant, ruošiant skleisti ir skleidžiant visuomenei.\n" +
+    "• Redakcinė atsakomybė yra atsakomybė už kontrolę, o ne vien už autorystę.\n" +
+    "• Ji apima visą informacijos skelbimo procesą.\n" +
+    "• Pirmasis etapas – informacijos rengimas.\n" +
+    "• Antrasis etapas – informacijos paruošimas skleisti.\n" +
+    "• Trečiasis etapas – informacijos skleidimas visuomenei.\n" +
+    "• Redakcija turi pareigą kontroliuoti skelbiamo turinio atitiktį įstatymų reikalavimams.\n" +
+    "• Redakcinė atsakomybė netaikoma retransliuotojui ir dalijimosi vaizdo medžiaga platformos paslaugos teikėjui.\n" +
+    "• Sąvokos numeracija pasikeitė 2023 m. balandžio 25 d. įstatymu Nr. XIV-1904.\n" +
+    "• Ankstesnėse nutartyse ši sąvoka gali būti nurodoma kaip VIĮ 2 straipsnio 50 dalis.\n\n" +
+
+    "4. VIĮ 54 STRAIPSNIS – REDAKCINĖS ATSAKOMYBĖS IŠIMTYS:\n" +
+    "• VIĮ 54 straipsnio 1 dalis nustato septynis atvejus, kai viešosios informacijos rengėjas ir skleidėjas gali neatsakyti už tikrovės neatitinkančios informacijos paskelbimą.\n" +
+    "• Bendra visų septynių atvejų sąlyga – turi būti nurodytas informacijos šaltinis.\n" +
+    "• 1 atvejis – informacija pateikta oficialiuose ar viešai paskelbtuose dokumentuose.\n" +
+    "• 2 atvejis – informacija viešai pasakyta per atvirus posėdžius, spaudos konferencijas ar mitingus, jeigu teiginiai neiškraipyti.\n" +
+    "• 3 atvejis – informacija anksčiau paskelbta kitose visuomenės informavimo priemonėse ir nėra paneigta.\n" +
+    "• 4 atvejis – informacija paskelbta tiesioginėse programose arba naudotojų, nesusijusių su rengėju.\n" +
+    "• 5 atvejis – informacija pateikta ne paties rengėjo parengtoje rinkimų programoje.\n" +
+    "• 6 atvejis – informacija pateikta neanoniminiuose reklaminiuose skelbimuose.\n" +
+    "• 7 atvejis – informacija pateikta kaip nuomonė, komentaras ar vertinimas.\n" +
+    "• VIĮ 54 straipsnio 2 dalis nustato, kad šiais atvejais už tikrovės neatitinkančios informacijos paskelbimą atsako tas, kas pirmas tokią informaciją paskleidė.\n" +
+    "• Atsakomybė savaime neišnyksta – ji tam tikrais atvejais perkeliama pirminiam informacijos skleidėjui.\n\n" +
+
+    "5. VIĮ 54 STRAIPSNIO 1 DALIES 7 PUNKTAS – NUOMONĖS IŠIMTIS:\n" +
+    "• Pagal 7 punktą redakcinė atsakomybė gali būti netaikoma, kai informacija pateikiama kaip nuomonė, komentaras ar vertinimas.\n" +
+    "• Tačiau ši nuostata nėra automatinis skydas nuo atsakomybės.\n" +
+    "• Vien informacijos įvardijimas nuomone nereiškia, kad jos skleidimas visada teisėtas.\n" +
+    "• Nuomonė gali pažeisti asmens garbę ir orumą, jeigu yra nesąžininga, įžeidžianti ir neturi pakankamo faktinio pagrindo.\n" +
+    "• Redakcija turi įvertinti nuomonės turinį, jos faktinį pagrindą ir pateikimo aplinkybes.\n" +
+    "• Jeigu redakcija žino, kad pašnekovo nuomonė grindžiama neteisingais duomenimis, negali automatiškai remtis 7 punktu.\n" +
+    "• Saviraiškos laisve negalima piktnaudžiauti siekiant ne informuoti visuomenę, o kitų tikslų.\n" +
+    "• Šios nuostatos taikymas išsamiai išaiškintas LAT 2024 m. sausio 18 d. nutartyje Nr. e3K-3-61-823/2024.\n\n" +
+
+    "6. VISUOMENĖS INFORMAVIMO ETIKOS KODEKSO REIKŠMĖ:\n" +
+    "• Profesinės etikos normos yra reikšmingos vertinant žurnalisto ir redakcijos sąžiningumą.\n" +
+    "• Etikos kodekso 9 straipsnis nustato, kad žurnalistas, prašydamas informacijos, turi prisistatyti vardu ir pavarde bei nurodyti atstovaujamą visuomenės informavimo priemonę.\n" +
+    "• Žurnalistas turi įspėti, kad jo pokalbio metu gauti žodžiai gali būti paskelbti.\n" +
+    "• Jeigu pokalbis įrašomas, asmuo apie tai turi būti informuotas.\n" +
+    "• Etikos kodekso 14 straipsnis reglamentuoja informacijos šaltinio nurodymą ir apsaugą.\n" +
+    "• Jeigu šaltinis prašo likti neįvardytas, jo tapatybė negali būti atskleista.\n" +
+    "• Tokiu atveju žurnalistas prisiima atsakomybę už skelbiamos informacijos patikimumą.\n" +
+    "• Etikos pažeidimas savaime nereiškia, kad veiksmai automatiškai yra neteisėti civilinės atsakomybės prasme.\n" +
+    "• Vis dėlto etikos pažeidimas gali būti vienas iš įrodymų, vertinamų nustatant, ar žurnalistas veikė sąžiningai.\n" +
+    "• Etikos nesilaikymas taip pat gali lemti tam tikrų VIĮ numatytų privilegijų netekimą.\n\n" +
+
+    "7. ETIKOS PAŽEIDIMO IR TEISINĖS ATSAKOMYBĖS SANTYKIS:\n" +
+    "• Profesinės etikos atsakomybė ir teisinė atsakomybė yra skirtingos sistemos.\n" +
+    "• Visuomenės informavimo etikos komisija vertina profesinės etikos laikymąsi.\n" +
+    "• Civilinis teismas vertina civilinės atsakomybės sąlygas ir sprendžia dėl žalos atlyginimo.\n" +
+    "• Etikos institucijos sprendimas savaime neįrodo visų civilinės atsakomybės sąlygų.\n" +
+    "• Tačiau teismas gali vertinti etikos komisijos nustatytas aplinkybes kartu su kitais įrodymais.\n" +
+    "• Lygiai taip pat civilinio ieškinio atmetimas savaime nereiškia, kad profesinės etikos pažeidimo nebuvo.\n" +
+    "• Vienas įvykis gali būti nagrinėjamas keliuose teisiniuose ir profesiniuose forumuose.\n\n" +
+
+    "8. INFORMACIJOS ŠALTINIO NURODYMO REIKŠMĖ:\n" +
+    "• VIĮ 54 straipsnyje nustatytoms atsakomybės išimtims būtinas informacijos šaltinio nurodymas.\n" +
+    "• Žurnalistas turi aiškiai atskirti savo teiginius nuo pašnekovo teiginių.\n" +
+    "• Informacijos šaltinio nurodymas nėra vien formalumas – jis leidžia įvertinti informacijos kilmę ir patikimumą.\n" +
+    "• Jeigu žurnalistas naudojasi neįvardytu šaltiniu, jam tenka didesnė atsakomybė už informacijos patikimumą.\n" +
+    "• Negalima sąmoningai iškraipyti šaltinio pateiktų duomenų ar pateikti jų taip, kad auditorija būtų suklaidinta.\n\n" +
+
+    "9. REDAKCIJOS KONTROLĖ PRIEŠ PUBLIKAVIMĄ:\n" +
+    "• Redakcija turi patikrinti, ar skelbiami teiginiai atitinka tikrovę.\n" +
+    "• Būtina atskirti faktinius teiginius nuo nuomonių.\n" +
+    "• Reikia patikrinti, ar nuomonė turi pakankamą faktinį pagrindą.\n" +
+    "• Reikia įvertinti, ar turima duomenų, paneigiančių pašnekovo teiginius.\n" +
+    "• Būtina įvertinti šaltinio patikimumą ir informacijos gavimo būdą.\n" +
+    "• Reikia suteikti kritikuojamam asmeniui realią galimybę pateikti savo poziciją.\n" +
+    "• Svarbu įvertinti, ar asmens vardas ir nuotrauka iš tiesų reikalingi viešajam interesui.\n" +
+    "• Reikia įvertinti, ar laidos vedėjai arba žurnalistai neperėmė pašnekovo kaltinimų kaip savo teiginių.\n" +
+    "• Būtina įvertinti, ar buvo reali skubos priežastis informaciją paskelbti nedelsiant.\n\n" +
+
+    "10. EGZAMINUI SVARBIAUSIA:\n" +
+    "• VIĮ 51 straipsnis nustato, kas atsako už viešosios informacijos rengimą ir platinimo tvarkos pažeidimus.\n" +
+    "• VIĮ 52 straipsnis leidžia kraštutiniu atveju sustabdyti veiklą iki 3 mėnesių, tačiau tik esant visoms įstatyme nustatytoms sąlygoms.\n" +
+    "• Redakcinė atsakomybė pagal VIĮ 2 straipsnio 51 dalį yra atsakomybė už informacijos kontrolę, o ne vien jos autorystę.\n" +
+    "• VIĮ 54 straipsnio 1 dalyje nustatytos septynios redakcinės atsakomybės išimtys.\n" +
+    "• Visoms septynioms išimtims būtina nurodyti informacijos šaltinį.\n" +
+    "• 54 straipsnio 1 dalies 7 punktas nėra automatinis skydas nuomonei.\n" +
+    "• Nesąžininga, įžeidžianti ir faktinio pagrindo neturinti nuomonė gali sukelti atsakomybę.\n" +
+    "• Etikos pažeidimas savaime nereiškia civilinės atsakomybės, tačiau gali būti svarbus sąžiningumo vertinimo įrodymas.\n" +
+    "• Redakcija atsako už savo kontrolės pareigą ir negali visos atsakomybės perkelti pašnekovui."
+},
+
+{
+  id: 72,
+  title: "3.4. LAT praktika: žurnalisto garbės ir orumo apsauga bei redakcinė atsakomybė",
+  important: true,
+  thumbnail: "https://i.pinimg.com/originals/2c/b0/71/2cb071f5837de63d0b80a12026704518.gif",
+  date: "2026-11-29",
+  author: "media.law",
+  category: "Žurnalistikos etika ir žiniasklaidos teisė",
+  tags: [
+    "LAT 2022 metų byla",
+    "LAT 2024 metų byla",
+    "CK 2.24 straipsnis",
+    "Garbė ir orumas",
+    "Nuomonė ir žinia",
+    "Redakcinė atsakomybė",
+    "VIĮ 54 straipsnis",
+    "Solidarioji atsakomybė",
+    "Turtinė žala",
+    "Bylinėjimosi išlaidos"
+  ],
+  excerpt: "Dviejų pagrindinių Lietuvos Aukščiausiojo Teismo bylų analizė: žurnalisto garbės ir orumo apsauga nuo politiko melagingų pasisakymų bei redakcijos atsakomybė už pašnekovo nesąžiningos nuomonės paskelbimą.",
+  content:
+    "1. BYLA I – ŽURNALISTO GARBĖS IR ORUMO APSAUGA:\n" +
+    "• LAT 2022 m. liepos 8 d. nutartis Nr. e3K-3-197-421/2022.\n" +
+    "• Byla susijusi su politiko viešai paskleistais teiginiais apie žurnalistą.\n" +
+    "• 2020 m. gruodžio 3 d. Seimo rytinio posėdžio metu Seimo narys pareiškė, kad prieš dieną per nuotolinį komiteto posėdį už jo nugaros pasirodęs apsinuoginęs vyras buvo žinomas žurnalistas.\n" +
+    "• Teiginys buvo pakartotas ne vieną kartą.\n" +
+    "• Žurnalistas kreipėsi į teismą dėl garbės ir orumo pažeidimo.\n" +
+    "• Jis prašė pripažinti paskleistą žinią neatitinkančia tikrovės, įpareigoti ją paneigti spaudos konferencijoje ir priteisti neturtinę žalą.\n" +
+    "• Teisinis pagrindas – CK 2.24 straipsnis.\n\n" +
+
+    "2. CK 2.24 STRAIPSNIS – GARBĖS IR ORUMO GYNIMAS:\n" +
+    "• CK 2.24 straipsnis reglamentuoja asmens garbės ir orumo gynimą, kai paskleidžiami tikrovės neatitinkantys ir žeminantys duomenys.\n" +
+    "• Ieškovas turi įrodyti keturias sąlygas:\n" +
+    "1) duomenys buvo paskleisti;\n" +
+    "2) duomenys yra apie ieškovą;\n" +
+    "3) duomenys žemina jo garbę ir orumą;\n" +
+    "4) duomenys neatitinka tikrovės.\n" +
+    "• Teismų praktikoje garbės ir orumo pažeidimas gali kilti ne tik dėl tikrovės neatitinkančių žinių.\n" +
+    "• Pažeidimą gali sudaryti ir nesąžininga, pakankamo faktinio pagrindo neturinti bei įžeidžianti nuomonė.\n" +
+    "• Šis išaiškinimas pateiktas LAT 2020 m. lapkričio 20 d. nutartyje Nr. e3K-3-247-701/2020, 36 punkte.\n" +
+    "• Todėl nuomonė nėra visiškai apsaugota nuo atsakomybės.\n\n" +
+
+    "3. BYLA I – KODĖL ARGUMENTAS APIE HUMORĄ NEPADĖJO:\n" +
+    "• Teismas vertino, ar pasisakymas buvo žinia, ar nuomonė.\n" +
+    "• Nustatyta, kad tai buvo žinia, nes pats atsakovas pripažino pateikęs melagingus duomenis.\n" +
+    "• Teiginiai buvo susiję su itin jautria ieškovo privataus gyvenimo sritimi.\n" +
+    "• Teiginiai nebuvo susiję su žurnalisto viešąja profesine veikla.\n" +
+    "• Jie neprisidėjo prie jokios visuomenei reikšmingos diskusijos.\n" +
+    "• Pasisakymas buvo atsakas į žurnalistinę Seimo nario veiklos priežiūrą.\n" +
+    "• Teismas atsižvelgė į atsakovo, kaip Seimo nario, statusą ir pareigą atsakingai reikšti viešus teiginius.\n" +
+    "• Politikai turi toleruoti platesnę kritiką pagal Lingens doktriną.\n" +
+    "• Tačiau ši taisyklė nereiškia, kad politikai gali laisvai skleisti melagingą informaciją apie kitus asmenis.\n" +
+    "• Teismas pripažino, kad žurnalisto garbė ir orumas buvo pažeisti.\n" +
+    "• Teismas pabrėžė, kad politikas, nesutinkantis su žurnalisto veikla, turi galimybę ginti savo interesus teisminiu keliu, o ne skleisti atsakomuosius melagingus teiginius.\n\n" +
+
+    "4. AXEL SPRINGER KRITERIJŲ TAIKYMAS BYLOJE I:\n" +
+    "• Teismas rėmėsi EŽTT Axel Springer byla suformuluotais saviraiškos laisvės ir privatumo derinimo kriterijais.\n" +
+    "• Buvo vertinama publikacijos reikšmė viešojo intereso diskusijai.\n" +
+    "• Buvo vertinamas asmens statusas ir publikacijos tema.\n" +
+    "• Buvo atsižvelgta į informacijos pobūdį, jos tikrumą ir paskelbimo aplinkybes.\n" +
+    "• Taip pat vertintas paskelbimo poveikis ir galimos sankcijos.\n" +
+    "• Byloje svarbiausia buvo tai, kad melagingas teiginys neturėjo jokio reikšmingo indėlio į viešąją diskusiją.\n\n" +
+
+    "5. BYLA II – REDAKCINĖ ATSAKOMYBĖ UŽ PAŠNEKOVO NUOMONĘ:\n" +
+    "• LAT 2024 m. sausio 18 d. nutartis Nr. e3K-3-61-823/2024.\n" +
+    "• Byla kilo dėl televizijos reportažo, kuriame buvo pateiktas pavežėjo interviu.\n" +
+    "• 2021 m. liepos 26 d. laidoje pavežėjas pasakojo apie konfliktą su keleiviu.\n" +
+    "• Jis teigė, kad keleivis galėjo būti ieškovas – buvęs Seimo narys ir vienas Sąjūdžio įkūrėjų.\n" +
+    "• Pavežėjas savo prielaidą grindė kelionės adresu, ten registruota įmone ir internete rastų nuotraukų palyginimu.\n" +
+    "• Prieš reportažą redakcija telefonu kalbėjosi su ieškovu.\n" +
+    "• Ieškovas nurodė, kad tuo metu Vilniuje nebuvo ir konflikte nedalyvavo.\n" +
+    "• Nepaisant to, reportažas parodytas nurodant ieškovo vardą, pavardę ir pateikiant jo nuotraukas.\n" +
+    "• Ieškovas reikalavo paneigti informaciją ir priteisti 5747,50 Eur turtinės bei 10 000 Eur neturtinės žalos.\n" +
+    "• Atsakovai buvo pavežėjas ir televizijos kanalo bendrovė.\n" +
+    "• Žurnalistas ir laidos gamintoja dalyvavo byloje kaip tretieji asmenys.\n\n" +
+
+    "6. BYLA II – PIRMOJI INSTANCIJA:\n" +
+    "• Pirmosios instancijos teismas ieškinį televizijos bendrovei atmetė.\n" +
+    "• Teismas laikė, kad pavežėjo teiginys buvo subjektyvus įspūdis, o ne kategoriška išvada.\n" +
+    "• Reportaže buvo pateikta ir ieškovo pozicija bei keleivio nuotrauka.\n" +
+    "• Teismas manė, kad žiūrovai galėjo susidaryti savo nuomonę.\n" +
+    "• Buvo padaryta išvada, kad redakcija, neatsiribodama nuo pašnekovo teiginių, neperžengė žurnalistinės veiklos ribų.\n\n" +
+
+    "7. BYLA II – APELIACINĖ INSTANCIJA:\n" +
+    "• Apeliacinės instancijos teismas pirmosios instancijos sprendimą pakeitė.\n" +
+    "• Redakcija jau prieš reportažą turėjo informacijos, kuri paneigė pašnekovo prielaidą.\n" +
+    "• Todėl redakcija negalėjo nesuprasti, kad skelbiama informacija gali būti neteisinga.\n" +
+    "• Nuotraukų palyginimas internete nėra pakankama priemonė asmens tapatybei nustatyti.\n" +
+    "• Laidoje situacija pateikta kaip kriminalinis įvykis.\n" +
+    "• Reportažo pateikimo būdas sustiprino neigiamą įspūdį apie ieškovą.\n" +
+    "• Teismas nustatė, kad tikslas buvo ne visuomenės informavimas, o žiūrimumo didinimas.\n" +
+    "• Abu atsakovai pripažinti solidariai atsakingais.\n\n" +
+
+    "8. BYLA II – KĄ NAGRINĖJO KASACINIS TEISMAS:\n" +
+    "• Kasaciniame procese buvo nagrinėjami du pagrindiniai teisės klausimai.\n" +
+    "• Pirmasis – ar redakcinė atsakomybė gali būti taikoma už kito asmens nuomonės paskelbimą interviu forma pagal VIĮ 54 straipsnio 1 dalies 7 punktą.\n" +
+    "• Antrasis – kaip kvalifikuoti išlaidas, kurias asmuo patyrė gindamas savo teises ne teisme.\n" +
+    "• Buvo sprendžiama, ar tokios išlaidos laikytinos nuostoliais, ar bylinėjimosi išlaidomis.\n" +
+    "• Pagal CPK 353 straipsnio 1 dalį kasacinis teismas iš naujo nevertina įrodymų.\n" +
+    "• Klausimas, ar redakcija veikė sąžiningai, yra fakto klausimas.\n" +
+    "• Kasacinis teismas nagrinėja teisės normų aiškinimo ir taikymo klausimus.\n\n" +
+
+    "9. PAGRINDINĖ KASACINIO TEISMO IŠVADA – ATSAKOMYBĖ UŽ NESĄŽININGĄ NUOMONĘ:\n" +
+    "• Redakcinė atsakomybė gali kilti ne tik dėl tikrovės neatitinkančių žinių paskelbimo.\n" +
+    "• Ji gali būti taikoma ir už nesąžiningos nuomonės, žeminančios asmens garbę ir orumą, paskleidimą.\n" +
+    "• Rengėjas gali išvengti atsakomybės, jeigu sąžiningai stengėsi kontroliuoti skelbiamos nuomonės atitiktį teisės aktų reikalavimams.\n" +
+    "• Redakcija privalo įvertinti ne tik pašnekovo pasisakymą, bet ir turimus duomenis apie jo patikimumą.\n" +
+    "• Šioje byloje redakcija neapsiribojo neutraliu pašnekovo nuomonės pateikimu.\n" +
+    "• Garbės ir orumo pažeidimą lėmė ir pačių laidos vedėjų veiksmai.\n" +
+    "• Skleidžiant nuomonę nebuvo veikta sąžiningai ir etiškai.\n" +
+    "• Todėl redakcijai galėjo būti taikoma atsakomybė.\n\n" +
+
+    "10. KUR BAIGIASI VIĮ 54 STRAIPSNIO 1 DALIES 7 PUNKTO APSAUGA:\n" +
+    "• Nuomonės paskelbimas savaime neatleidžia redakcijos nuo atsakomybės.\n" +
+    "• 7 punktas negali būti naudojamas kaip priemonė piktnaudžiauti saviraiškos laisve.\n" +
+    "• Jis netaikomas, kai nustatoma, kad saviraiškos laisve naudotasi siekiant ne sąžiningo visuomenės informavimo, o kitų tikslų.\n" +
+    "• Vertinamas publikacijos turinys, tema ir forma.\n" +
+    "• Vertinamas asmens žinomumas.\n" +
+    "• Vertinamas informacijos gavimo būdas ir jos patikimumas.\n" +
+    "• Vertinama, ar buvo būtina skelbti informaciją skubiai.\n" +
+    "• Vertinamas bendras reportažo kontekstas ir tikslas.\n" +
+    "• Praktinė taisyklė – teiginys „tai tik jo nuomonė“ neapsaugo redakcijos, jeigu ji turi duomenų, kad nuomonė neturi faktinio pagrindo.\n\n" +
+
+    "11. NUOSTOLIAI AR BYLINĖJIMOSI IŠLAIDOS:\n" +
+    "• LAT 2024 m. byloje taip pat nagrinėtas išlaidų, patirtų ginant pažeistas teises, teisinis kvalifikavimas.\n" +
+    "• Bylinėjimosi išlaidos – turtiniai praradimai, tiesiogiai susiję su pažeistos teisės gynimu teismine tvarka.\n" +
+    "• Nuostoliai pagal CK 6.249 straipsnį gali apimti išlaidas, patirtas neteisminėse procedūrose, jeigu jos atitinka nuostolių sąlygas.\n" +
+    "• Advokato išlaidos rengiant skundus Žurnalistų etikos inspektoriaus tarnybai ir Visuomenės informavimo etikos komisijai bei dalyvaujant komisijos posėdyje buvo pripažintos nuostoliais.\n" +
+    "• Šios procedūros nėra privalomos ir nėra tiesiogiai susijusios su teisminiu gynimu.\n" +
+    "• Išlaidos rengiant reikalavimą dėl reportažo panaikinimo ir atsiprašymo pripažintos bylinėjimosi išlaidomis.\n" +
+    "• Šios išlaidos patirtos privalomoje neteisminėje bylos nagrinėjimo stadijoje ir buvo neatsiejamai susijusios su byla.\n" +
+    "• Teismas taip pat pažymėjo, kad teisės normos pažeidimas, neturėjęs įtakos galutiniam procesiniam rezultatui, savaime nėra pagrindas panaikinti iš esmės teisėtą sprendimą.\n\n" +
+
+    "12. SOLIDARIOJI ATSAKOMYBĖ:\n" +
+    "• Solidarioji atsakomybė reiškia, kad keli asmenys gali atsakyti už tą pačią žalą.\n" +
+    "• Deliktiniuose santykiuose solidarioji atsakomybė gali būti taikoma, kai asmenis sieja bendri veiksmai dėl atsiradusių padarinių.\n" +
+    "• Ji gali būti taikoma ir tada, kai asmenis sieja bendri neteisėti veiksmai, nors vienas iš jų tiesiogiai žalos nepadaro, bet žino apie kito veiksmų neteisėtumą.\n" +
+    "• Solidarioji atsakomybė galima ir tada, kai asmenys prisideda prie žalos kurstymo, inicijavimo ar provokacijos.\n" +
+    "• Pagal paskaitoje aptartą taisyklę solidarioji atsakomybė netaikoma tik esant protingam pagrindui atskirti konkretiems asmenims tenkančias žalos dalis.\n" +
+    "• Įrodyti, kad žala nėra bendra, turi patys atsakovai.\n" +
+    "• 2024 m. byloje žalą lėmė ne tik pašnekovo nesąžininga nuomonė, bet ir pačios redakcijos veiksmai.\n" +
+    "• Todėl solidarioji atsakomybė buvo pagrįsta.\n" +
+    "• Praktinė reikšmė – redakcija negali automatiškai perkelti visos atsakomybės pašnekovui, jeigu pati prisidėjo prie žalos atsiradimo.\n\n" +
+
+    "13. KONTROLINIS SĄRAŠAS REDAKCIJAI PRIEŠ PUBLIKUOJANT KITŲ ASMENŲ TEIGINIUS:\n" +
+    "1) Ar tai žinia, ar nuomonė? Jeigu nuomonė, ar ji turi pakankamą faktinį pagrindą?\n" +
+    "2) Ar redakcija turi duomenų, kurie pašnekovo teiginį paneigia?\n" +
+    "3) Ar buvo patikrintas pašnekovo informacijos gavimo metodas, o ne tik jo galutinė išvada?\n" +
+    "4) Ar kritikuojamam asmeniui suteikta reali galimybė atsakyti?\n" +
+    "5) Ar jo pozicija pateikta lygiavertiškai?\n" +
+    "6) Ar asmens vardas ir nuotrauka būtini viešajam interesui, ar tik didina žiūrimumą?\n" +
+    "7) Ar laidos vedėjai teiginį pakartojo kaip savo?\n" +
+    "8) Ar egzistuoja reali skuba skelbti informaciją nedelsiant?\n" +
+    "• Šis kontrolinis sąrašas sudarytas remiantis 2024 m. byloje aptartais teisiniais kriterijais.\n\n" +
+
+    "14. DVIEJŲ LAT BYLŲ PALYGINIMAS:\n" +
+    "• 2022 m. byla – politikas paskleidė melagingą žinią apie žurnalistą; teismas gynė žurnalisto garbę ir orumą.\n" +
+    "• 2024 m. byla – redakcija paskelbė pašnekovo nuomonę apie konkretų asmenį, nors turėjo informaciją, keliančią abejonių dėl jos teisingumo.\n" +
+    "• 2022 m. byloje svarbiausia buvo politiko saviraiškos laisvės ir žurnalisto garbės bei orumo pusiausvyra.\n" +
+    "• 2024 m. byloje svarbiausia buvo redakcinės kontrolės pareiga ir nuomonės išimties ribos.\n" +
+    "• Abi bylos patvirtina, kad saviraiškos laisvė nėra absoliuti.\n" +
+    "• Abi bylos pabrėžia faktinio pagrindo, sąžiningumo ir viešojo intereso svarbą.\n" +
+    "• 2022 m. byla rodo, kad politiko statusas nesuteikia teisės skleisti melagingų teiginių apie kitus asmenis.\n" +
+    "• 2024 m. byla rodo, kad redakcija atsako už savo kontrolės pareigą ir negali pasislėpti už pašnekovo nuomonės.\n\n" +
+
+    "15. EGZAMINUI SVARBIAUSIA:\n" +
+    "• CK 2.24 straipsnis reglamentuoja garbės ir orumo gynimą.\n" +
+    "• Ieškovas turi įrodyti duomenų paskleidimą, jų sąsają su ieškovu, žeminantį pobūdį ir neatitiktį tikrovei.\n" +
+    "• Nuomonė taip pat gali pažeisti garbę ir orumą, jeigu ji nesąžininga, įžeidžianti ir neturi faktinio pagrindo.\n" +
+    "• LAT 2022 m. liepos 8 d. nutartis Nr. e3K-3-197-421/2022 – politiko melagingi teiginiai apie žurnalistą nebuvo apsaugoti kaip humoras.\n" +
+    "• LAT 2024 m. sausio 18 d. nutartis Nr. e3K-3-61-823/2024 – redakcinė atsakomybė gali kilti už nesąžiningos nuomonės paskelbimą.\n" +
+    "• VIĮ 54 straipsnio 1 dalies 7 punktas nėra automatinis atleidimas nuo atsakomybės.\n" +
+    "• Redakcija turi sąžiningai kontroliuoti skelbiamą informaciją ir vertinti jos faktinį pagrindą.\n" +
+    "• Kasacinis teismas iš naujo nevertina įrodymų pagal CPK 353 straipsnio 1 dalį.\n" +
+    "• Neteisminės savanoriškos gynybos išlaidos gali būti nuostoliai pagal CK 6.249 straipsnį.\n" +
+    "• Solidarioji atsakomybė gali kilti, kai žalą sukėlė bendri pašnekovo ir redakcijos veiksmai.\n" +
+    "• Svarbiausia praktinė taisyklė – redakcija negali teisintis vien tuo, kad neteisingą teiginį pasakė pašnekovas."
 }
+
     ];
