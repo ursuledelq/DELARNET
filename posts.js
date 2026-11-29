@@ -2610,8 +2610,7 @@ content: "1. GEDIMINO VALDYMAS (1316–1341 M.):\n" +
     "• EMFA – pagrindinė dalis taikoma nuo 2025-08-08.\n" +
     "• RSF ir MPM – rodikliai, o ne teisės normos.\n" +
     "• LRT nepriklausomumas – politinio spaudimo ir visuomenės teisės gauti įvairią informaciją klausimas."
-},
-        
+},    
 {
   id: 64,
   title: "2. Saviraiškos laisvė ir jos ribojimo testai",
@@ -2716,7 +2715,6 @@ content: "1. GEDIMINO VALDYMAS (1316–1341 M.):\n" +
     "• Cenzūros draudimas nereiškia, kad redaktorius privalo skelbti kiekvieną pateiktą tekstą.\n" +
     "• EŽTK 8 ir 10 straipsniai turi būti derinami, o ne automatiškai suteikiama pirmenybė vienam iš jų."
 },
-        
 {
   id: 65,
   title: "2. Saviraiškos laisvė, garbė, orumas ir privatus gyvenimas",
@@ -2814,7 +2812,6 @@ content: "1. GEDIMINO VALDYMAS (1316–1341 M.):\n" +
     "• Visuomenės smalsumas nėra tapatus viešajam interesui.\n" +
     "• Sankcijos neproporcingumas gali lemti saviraiškos laisvės pažeidimą net tada, kai informacijos ribojimas iš esmės buvo pateisinamas."
 },
-        
 {
   id: 66,
   title: "2. Žinia, nuomonė, garbė ir orumas – civilinė atsakomybė",
@@ -2948,7 +2945,6 @@ content: "1. GEDIMINO VALDYMAS (1316–1341 M.):\n" +
     "• Privatumo byloje tiesos įrodymas savaime nepašalina pažeidimo.\n" +
     "• Viešasis interesas nėra tas pats, kas visuomenės smalsumas."
 },
-
 {
   id: 67,
   title: "2. Neapykantos kurstymas, žurnalisto apsauga ir SLAPP",
@@ -3077,7 +3073,6 @@ content: "1. GEDIMINO VALDYMAS (1316–1341 M.):\n" +
     "• SLAPP atveju atgrasomasis poveikis gali atsirasti dar iki teismo sprendimo.\n" +
     "• Anti-SLAPP direktyva – Direktyva (ES) 2024/1069."
 },
-
 {
   id: 68,
   title: "2. Žurnalistikos etikos kodeksas ir saviraiškos laisvės ribojimai",
@@ -3249,8 +3244,4 @@ content: "1. GEDIMINO VALDYMAS (1316–1341 M.):\n" +
     "• EŽTK taikoma tiesiogiai, o EŽTT jurisprudencija yra svarbi nacionalinių teismų praktikai.\n" +
     "• JAV ir Europos saviraiškos laisvės modeliai skiriasi, todėl jų standartų negalima automatiškai sutapatinti."
 }
-
-
-
-
     ];
