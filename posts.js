@@ -2610,6 +2610,647 @@ content: "1. GEDIMINO VALDYMAS (1316–1341 M.):\n" +
     "• EMFA – pagrindinė dalis taikoma nuo 2025-08-08.\n" +
     "• RSF ir MPM – rodikliai, o ne teisės normos.\n" +
     "• LRT nepriklausomumas – politinio spaudimo ir visuomenės teisės gauti įvairią informaciją klausimas."
+},
+        
+{
+  id: 64,
+  title: "2. Saviraiškos laisvė ir jos ribojimo testai",
+  important: true,
+  thumbnail: "https://i.pinimg.com/originals/2c/b0/71/2cb071f5837de63d0b80a12026704518.gif",
+  date: "2026-11-28",
+  author: "media.law",
+  category: "Žiniasklaidos teisė",
+  tags: [
+    "Saviraiškos laisvė",
+    "Konstitucija",
+    "EŽTK 10 straipsnis",
+    "Konstitucinis Teismas",
+    "EŽTT",
+    "Proporcingumas",
+    "Cenzūra",
+    "Žodžio laisvė"
+  ],
+  excerpt: "Saviraiškos laisvės teisinis statusas, absoliučių ir kvalifikuotų teisių skirtumai, Konstitucijos 25 ir 44 straipsniai, KT keturių sąlygų ir EŽTT trijų dalių ribojimo testai.",
+  content:
+    "1. SAVIRAIŠKOS LAISVĖS SAMPRATA:\n" +
+    "• Teisinis terminas yra „saviraiškos laisvė“, o „žodžio laisvė“ dažniau vartojama istorine ir politine prasme.\n" +
+    "• Saviraiškos laisvė apima teisę turėti savo nuomonę, ieškoti informacijos, ją gauti ir skleisti informaciją bei idėjas.\n" +
+    "• Ši teisė yra demokratinės visuomenės pagrindas, nes leidžia kritikuoti valdžią, dalyvauti politiniuose debatuose ir skleisti skirtingas idėjas.\n" +
+    "• Laisvė nėra absoliuti, tačiau valstybė taip pat negali riboti saviraiškos savo nuožiūra.\n" +
+    "• Handyside prieš Jungtinę Karalystę, Nr. 5493/72, 1976-12-07, § 49 – saviraiškos laisvė saugo ne tik palankiai vertinamas idėjas, bet ir tas, kurios įžeidžia, šokiruoja ar drumsčia visuomenę.\n\n" +
+
+    "2. ABSOLIUČIOS IR KVALIFIKUOTOS TEISĖS:\n" +
+    "• Absoliuti teisė – tokia, kurios negalima riboti jokiu tikslu ar proporcingumo argumentu.\n" +
+    "• EŽTK absoliučiomis laikomos, be kita ko, 3 straipsnyje įtvirtintas kankinimo draudimas, 4 straipsnio 1 dalyje nustatytas vergijos draudimas ir 7 straipsnio teisėtumo principas.\n" +
+    "• Konstitucijos 21 straipsnio 3 dalis draudžia kankinti, žaloti, žeminti žmogaus orumą ir žiauriai su juo elgtis.\n" +
+    "• Saviraiškos laisvė nėra absoliuti – tai kvalifikuota teisė.\n" +
+    "• Jos ribojimo galimybė nustatyta EŽTK 10 straipsnio 2 dalyje ir Konstitucijos 25 straipsnio 3 bei 4 dalyse.\n" +
+    "• Kvalifikuotos teisės statusas nereiškia, kad teisė yra mažiau svarbi. Tai reiškia, kad ją reikia derinti su kitomis konstitucinėmis vertybėmis.\n\n" +
+
+    "3. LIETUVOS RESPUBLIKOS KONSTITUCIJOS 25 STRAIPSNIS:\n" +
+    "• 1 dalis – žmogus turi teisę turėti savo įsitikinimus ir juos laisvai reikšti.\n" +
+    "• 2 dalis – žmogui neturi būti kliudoma ieškoti, gauti ir skleisti informaciją bei idėjas.\n" +
+    "• 3 dalis – saviraiškos laisvė gali būti ribojama įstatymu, kai tai būtina apsaugoti žmogaus sveikatą, garbę, orumą, privatų gyvenimą, dorovę arba ginti konstitucinę santvarką.\n" +
+    "• 4 dalis – saviraiškos laisvė nesuderinama su nusikalstamais veiksmais: tautinės, rasinės, religinės ar socialinės neapykantos, prievartos ir diskriminacijos kurstymu, šmeižtu ir dezinformacija.\n" +
+    "• Pagrindinis skirtumas: 3 dalyje numatytas teisių balansavimas ir proporcingumo vertinimas, o 4 dalyje nustatytas nesuderinamumas su nusikalstamais veiksmais.\n" +
+    "• 5 dalis numato teisę įstatymo nustatyta tvarka gauti valstybės įstaigų turimą informaciją apie save.\n\n" +
+
+    "4. CENZŪROS DRAUDIMAS – KONSTITUCIJOS 44 STRAIPSNIS:\n" +
+    "• Masinės informacijos cenzūra draudžiama.\n" +
+    "• Valstybė, politinės partijos, organizacijos ir asmenys negali monopolizuoti masinės informacijos priemonių.\n" +
+    "• Cenzūra – valstybės vykdoma išankstinė informacijos turinio kontrolė.\n" +
+    "• Konstitucinis Teismas 1995-04-20 nutarime „Dėl Lietuvos radijo ir televizijos statuto“, byla Nr. 19/94, išaiškino, kad cenzūros draudimas nereiškia įstatymų neribojamos informacijos laisvės.\n" +
+    "• Leidėjo ar redaktoriaus reikalavimai dėl informacijos turinio, sprendimai skelbti ar neskelbti kūrinį nėra cenzūra.\n" +
+    "• Redaktoriaus sprendimas neskelbti straipsnio yra redakcinės atsakomybės klausimas, o ne savaime konstitucinės teisės pažeidimas.\n" +
+    "• 44 straipsnis apima du savarankiškus principus: cenzūros draudimą ir žiniasklaidos monopolizavimo draudimą.\n\n" +
+
+    "5. KONSTITUCINIO TEISMO RIBOJIMO TESTAS – 4 SĄLYGOS:\n" +
+    "Ribojimas teisėtas tik tada, kai tenkinamos visos keturios sąlygos:\n" +
+    "1) Ribojimas nustatytas įstatymu, o ne poįstatyminiu aktu, nutarimu ar įsakymu.\n" +
+    "2) Ribojimas būtinas demokratinėje visuomenėje, siekiant apsaugoti kitų asmenų teises, laisves ir konstitucines vertybes.\n" +
+    "3) Ribojimu nepaneigiama pačios teisės prigimtis ir esmė – negalima panaikinti teisės turinio.\n" +
+    "4) Laikomasi proporcingumo principo.\n" +
+    "• Sąlygos kumuliatyvios – turi būti įvykdytos visos keturios.\n" +
+    "• Jeigu bent viena sąlyga netenkinama, ribojimas yra antikonstitucinis.\n" +
+    "• KT 2005-09-19 ir 2005-09-29 nutarimai.\n" +
+    "• Konstitucijos 25 straipsnio 3 dalyje nurodytų vertybių sąrašas nėra baigtinis – ribojimas gali būti grindžiamas ir kitų konstitucinių vertybių apsauga.\n\n" +
+
+    "6. PROPORCINGUMO PRINCIPAS:\n" +
+    "Proporcingumas yra konstitucinio teisinės valstybės principo elementas. Jį sudaro trys patikrinimai:\n" +
+    "• Tinkamumas – pasirinkta priemonė turi būti tinkama teisėtam ir visuomenei svarbiam tikslui pasiekti.\n" +
+    "• Būtinumas – negali būti kitos, mažiau teises ribojančios, bet tokio pat veiksmingumo priemonės.\n" +
+    "• Proporcingumas siaurąja prasme – asmens teisių suvaržymas negali būti akivaizdžiai didesnis už siekiamą naudą.\n" +
+    "• Žiniasklaidos ginčuose galimas priemonių laipsniškumas: paneigimas, neturtinės žalos atlyginimas, baudžiamoji atsakomybė.\n" +
+    "• Griežtesnė priemonė turi būti atskirai pagrįsta.\n\n" +
+
+    "7. EŽTT TRIJŲ DALIŲ TESTAS – EŽTK 10 STRAIPSNIO 2 DALIS:\n" +
+    "1) TEISĖTUMAS – ribojimas turi būti nustatytas įstatymu. Norma turi būti prieinama, aiški ir jos pasekmės turi būti numatomos. Neaiški norma testo neatlaiko.\n" +
+    "2) TEISĖTAS TIKSLAS – ribojimu turi būti siekiama bent vieno EŽTK 10 straipsnio 2 dalyje nurodyto tikslo. Tikslų sąrašas yra baigtinis.\n" +
+    "3) BŪTINUMAS DEMOKRATINĖJE VISUOMENĖJE – turi egzistuoti neatidėliotinas socialinis reikalingumas, o nacionalinių institucijų nurodyti pagrindai turi būti reikšmingi ir pakankami.\n" +
+    "• Proporcingumas vertinamas trečiojoje stadijoje kaip būtinumo dalis, o ne atskiras ketvirtasis etapas.\n" +
+    "• Testas taikomas nuosekliai. Jeigu pirmoji sąlyga netenkinama, kitų sąlygų vertinti nebereikia.\n\n" +
+
+    "8. EŽTK 10 STRAIPSNIO 2 DALIES TEISĖTI TIKSLAI:\n" +
+    "• Valstybės saugumas.\n" +
+    "• Teritorinis vientisumas.\n" +
+    "• Visuomenės apsauga.\n" +
+    "• Viešosios tvarkos pažeidimų ir nusikaltimų prevencija.\n" +
+    "• Žmonių sveikatos ir moralės apsauga.\n" +
+    "• Kitų asmenų garbės ir teisių apsauga.\n" +
+    "• Įslaptintos informacijos atskleidimo prevencija.\n" +
+    "• Teisminės valdžios autoriteto ir nešališkumo užtikrinimas.\n\n" +
+
+    "9. EŽTK 8 IR 10 STRAIPSNIŲ SANTYKIS:\n" +
+    "• 10 straipsnis saugo saviraiškos laisvę.\n" +
+    "• 8 straipsnis saugo privataus ir šeimos gyvenimo gerbimą, būsto neliečiamybę, susirašinėjimo slaptumą ir reputaciją.\n" +
+    "• Garbės, orumo ir reputacijos ginčas nėra vien laisvės ir cenzūros klausimas – tai dviejų Konvencijos teisių kolizija.\n" +
+    "• Abi teisės turi vienodą teisinį statusą. Nė viena neturi automatinės pirmenybės.\n" +
+    "• Valstybė privalo saugoti ir saviraiškos laisvę, ir asmens reputaciją.\n\n" +
+
+    "10. EGZAMINUI SVARBIAUSIA:\n" +
+    "• Saviraiškos laisvė yra kvalifikuota, o ne absoliuti teisė.\n" +
+    "• Konstitucijos 25 str. 3 d. numato balansavimą, o 4 d. – nesuderinamumą su nusikalstamais veiksmais.\n" +
+    "• Konstitucinio Teismo testą sudaro keturios kumuliatyvios sąlygos.\n" +
+    "• EŽTT testą sudaro teisėtumas, teisėtas tikslas ir būtinumas demokratinėje visuomenėje.\n" +
+    "• Proporcingumas reikalauja pasirinkti mažiausiai teises ribojančią veiksmingą priemonę.\n" +
+    "• Cenzūros draudimas nereiškia, kad redaktorius privalo skelbti kiekvieną pateiktą tekstą.\n" +
+    "• EŽTK 8 ir 10 straipsniai turi būti derinami, o ne automatiškai suteikiama pirmenybė vienam iš jų."
+},
+        
+{
+  id: 65,
+  title: "2. Saviraiškos laisvė, garbė, orumas ir privatus gyvenimas",
+  important: true,
+  thumbnail: "https://i.pinimg.com/originals/2c/b0/71/2cb071f5837de63d0b80a12026704518.gif",
+  date: "2026-11-28",
+  author: "history.of.law",
+  category: "Žmogaus teisės ir žiniasklaidos teisė",
+  tags: [
+    "EŽTK 8 straipsnis",
+    "EŽTK 10 straipsnis",
+    "Konstitucijos 22 straipsnis",
+    "Garbė",
+    "Orumas",
+    "Privatus gyvenimas",
+    "Axel Springer",
+    "Von Hannover",
+    "Viešasis interesas"
+  ],
+  excerpt: "EŽTK 8 ir 10 straipsnių kolizija, Konstitucijos 22 straipsnio garantijos, šeši EŽTT balansavimo kriterijai, viešųjų asmenų apsauga ir visuomenės intereso samprata.",
+  content:
+    "1. DVIEJŲ KONSTITUCINIŲ VERTYBIŲ KOLIZIJA:\n" +
+    "• Vienoje pusėje – saviraiškos laisvė, kurią saugo EŽTK 10 straipsnis.\n" +
+    "• Kitoje pusėje – privataus ir šeimos gyvenimo apsauga, reputacija, garbė ir orumas, kuriuos saugo EŽTK 8 straipsnis.\n" +
+    "• Nė viena iš šių teisių neturi automatinės viršenybės.\n" +
+    "• Teismas turi nustatyti teisingą pusiausvyrą, atsižvelgdamas į konkrečios bylos aplinkybes.\n" +
+    "• Klausimas nėra „kuri teisė svarbesnė?“, o „kurie faktiniai ir teisiniai kriterijai nusveria konkrečioje byloje?“\n\n" +
+
+    "2. EŽTK 8 STRAIPSNIS – PRIVATAUS GYVENIMO APSAUGA:\n" +
+    "• Kiekvienas turi teisę į privataus ir šeimos gyvenimo gerbimą.\n" +
+    "• Saugoma būsto neliečiamybė ir susirašinėjimo slaptumas.\n" +
+    "• Valstybės institucijos gali riboti šią teisę tik įstatymų nustatytais atvejais ir kai tai būtina demokratinėje visuomenėje.\n" +
+    "• Reputacija taip pat gali patekti į 8 straipsnio apsaugos sritį.\n" +
+    "• Valstybė turi pozityvią pareigą užtikrinti, kad asmenys būtų apsaugoti nuo neteisėto kėsinimosi į jų reputaciją ir privatų gyvenimą.\n\n" +
+
+    "3. KONSTITUCIJOS 22 STRAIPSNIS:\n" +
+    "• Žmogaus privatus gyvenimas neliečiamas.\n" +
+    "• Asmens susirašinėjimas, pokalbiai telefonu ir kitoks susižinojimas neliečiami.\n" +
+    "• Informacija apie privatų asmens gyvenimą gali būti renkama tik motyvuotu teismo sprendimu ir tik pagal įstatymą.\n" +
+    "• Įstatymas ir teismas saugo nuo savavališko ar neteisėto kišimosi į asmeninį ir šeimyninį gyvenimą bei kėsinimosi į garbę ir orumą.\n" +
+    "• Konstitucijos 22 straipsnio 3 dalis informacijos rinkimą sieja su motyvuotu teismo sprendimu.\n" +
+    "• Straipsnis nustato ne tik draudimą kištis į privatų gyvenimą, bet ir pozityvią valstybės apsaugos pareigą.\n\n" +
+
+    "4. EŽTT ŠEŠI BALANSAVIMO KRITERIJAI:\n" +
+    "EŽTT Didžioji kolegija 2012-02-07 suformulavo kriterijus, pagal kuriuos nacionaliniai teismai turi vertinti saviraiškos laisvės ir privataus gyvenimo koliziją.\n" +
+    "1) Indėlis į viešojo intereso debatus – svarbiausias kriterijus. Vertinama, ar publikacija prisideda prie visuomenei svarbios diskusijos. Vien visuomenės smalsumo nepakanka.\n" +
+    "2) Asmens žinomumas ir publikacijos tema – politikas, pareigūnas, viešasis asmuo ir privatus asmuo turi skirtingą privatumo apsaugos lygį. Tačiau žinomumas savaime nepanaikina privatumo.\n" +
+    "3) Ankstesnis asmens elgesys – vertinama, ar pats asmuo anksčiau atskleidė konkrečią privataus gyvenimo sritį arba sąmoningai ją pavertė vieša.\n" +
+    "4) Informacijos gavimo būdas ir tikrumas – vertinama, ar informacija gauta teisėtai, ar faktai patikrinti, ar žurnalistas veikė sąžiningai.\n" +
+    "5) Publikacijos turinys, forma, pasekmės ir tikslas – vertinama, kokia informacija atskleista, kaip ji pateikta, kokia sklaidos apimtis ir kokios pasekmės asmeniui.\n" +
+    "6) Sankcijos sunkumas – net ir teisėtas ribojimas gali pažeisti 10 straipsnį, jei pritaikyta sankcija neproporcinga.\n\n" +
+
+    "5. PAGRINDINĖS EŽTT BYLOS:\n" +
+    "• Axel Springer AG prieš Vokietiją [DK], Nr. 39954/08, 2012-02-07 – nustatyti šeši saviraiškos laisvės ir reputacijos balansavimo kriterijai. Teismas konstatavo EŽTK 10 straipsnio pažeidimą.\n" +
+    "• Von Hannover prieš Vokietiją (Nr. 2) [DK], Nr. 40660/08 ir 60641/08, 2012-02-07 – taikyti tie patys šeši kriterijai. EŽTK 8 straipsnio pažeidimas nekonstatuotas.\n" +
+    "• Abi bylos suformavo bendrą metodiką, pagal kurią nacionaliniai teismai turi vertinti konfliktuojančias teises.\n" +
+    "• Jeigu nacionalinis teismas tinkamai pritaiko kriterijus, EŽTT paprastai nekeičia jo atlikto balansavimo.\n" +
+    "• Jeigu nacionalinis teismas kriterijų nepritaiko, EŽTT gali pats atlikti balansavimą.\n\n" +
+
+    "6. VIEŠIEJI IR PRIVATŪS ASMENYS:\n" +
+    "• Politikai ir kiti viešieji asmenys turi toleruoti platesnę ir aštresnę kritiką nei privatūs asmenys.\n" +
+    "• Politinė kalba ir diskusijos viešojo intereso klausimais turi ypač stiprią apsaugą pagal EŽTK 10 straipsnį.\n" +
+    "• Tačiau viešasis asmuo netampa beteisiu – jo privatus gyvenimas saugomas, kai informacija nėra susijusi su viešosiomis funkcijomis.\n" +
+    "• Viešas statusas savaime nereiškia, kad visuomenė turi teisę žinoti visas asmens gyvenimo detales.\n" +
+    "• Privataus asmens atžvilgiu kritikos ribos siauresnės.\n\n" +
+
+    "7. VALSTYBĖS TARNAUTOJŲ SAVIRAIŠKOS LAISVĖ:\n" +
+    "• Valstybės tarnautojų statusas gali lemti papildomus saviraiškos laisvės apribojimus.\n" +
+    "• Lojalumo, padorumo ir pavyzdingumo principai gali riboti tarnautojo teisę kritikuoti institucijų darbą.\n" +
+    "• Šie apribojimai siejami su tarnautojo statusu, o ne vien su jo išsakytos nuomonės turiniu.\n" +
+    "• LVAT bylos Nr. A-08-259-04 ir Nr. A-756-851-08.\n" +
+    "• Vis dėlto Konstitucijos 25 straipsnis ir 33 straipsnio 2 dalis garantuoja teisę kritikuoti valstybės įstaigų ar pareigūnų darbą.\n\n" +
+
+    "8. VIEŠASIS INTERESAS IR VISUOMENĖS SMALSUMAS:\n" +
+    "• Viešasis interesas – informacija, reikšminga visuomenei ir jos galimybei dalyvauti demokratiniame gyvenime.\n" +
+    "• Visuomenės smalsumas – noras sužinoti asmenines, intymias ar pramogines žinomų žmonių gyvenimo detales.\n" +
+    "• Šios sąvokos nėra tapačios.\n" +
+    "• Vien tai, kad informacija domina daug skaitytojų, dar nereiškia, kad ji turi viešąjį interesą.\n" +
+    "• Kuo labiau publikacija prisideda prie bendrojo intereso debatų, tuo stipresnė jai suteikiama saviraiškos laisvės apsauga.\n\n" +
+
+    "9. TEISMŲ BALANSAVIMO PRAKTINĖ SEKA:\n" +
+    "• Pirmiausia nustatoma, kokios teisės konfliktuoja.\n" +
+    "• Tada nustatoma, ar publikacija prisideda prie viešojo intereso diskusijos.\n" +
+    "• Įvertinamas asmens statusas, publikacijos tema ir ankstesnis asmens elgesys.\n" +
+    "• Tikrinamas informacijos gavimo būdas, faktų tikrumas ir žurnalisto sąžiningumas.\n" +
+    "• Vertinamas publikacijos turinys, forma ir pasekmės.\n" +
+    "• Galiausiai vertinamas sankcijos sunkumas ir proporcingumas.\n\n" +
+
+    "10. EGZAMINUI SVARBU:\n" +
+    "• EŽTK 8 ir 10 straipsniai turi vienodą statusą.\n" +
+    "• Reputacija gali būti saugoma pagal EŽTK 8 straipsnį.\n" +
+    "• Pagrindinis balansavimo įrankis – šeši Axel Springer ir Von Hannover kriterijai.\n" +
+    "• Svarbiausias kriterijus – publikacijos indėlis į viešojo intereso debatus.\n" +
+    "• Viešas asmuo turi toleruoti platesnę kritiką, bet nepraranda teisės į privatų gyvenimą.\n" +
+    "• Visuomenės smalsumas nėra tapatus viešajam interesui.\n" +
+    "• Sankcijos neproporcingumas gali lemti saviraiškos laisvės pažeidimą net tada, kai informacijos ribojimas iš esmės buvo pateisinamas."
+},
+        
+{
+  id: 66,
+  title: "2. Žinia, nuomonė, garbė ir orumas – civilinė atsakomybė",
+  important: true,
+  thumbnail: "https://i.pinimg.com/originals/2c/b0/71/2cb071f5837de63d0b80a12026704518.gif",
+  date: "2026-11-28",
+  author: "media.law",
+  category: "Civilinė ir žiniasklaidos teisė",
+  tags: [
+    "Žinia",
+    "Nuomonė",
+    "CK 2.24 straipsnis",
+    "Garbė ir orumas",
+    "LAT",
+    "EŽTT",
+    "Įrodinėjimo pareiga",
+    "Šmeižimas",
+    "Civilinė atsakomybė"
+  ],
+  excerpt: "Žinios ir nuomonės atribojimas, Visuomenės informavimo įstatymo apibrėžimai, LAT doktrina, garbės ir orumo gynimas, CK 2.24 straipsnio sistema ir įrodinėjimo pareigos paskirstymas.",
+  content:
+    "1. KODĖL SVARBU ATSKIRTI ŽINIĄ NUO NUOMONĖS:\n" +
+    "• Žinios ir nuomonės atribojimas yra ne vien terminologinis, bet ir procesinis klausimas.\n" +
+    "• Nuo teiginio kvalifikavimo priklauso, kam tenka įrodinėjimo pareiga.\n" +
+    "• ŽINIA – objektyvus teiginys apie faktus, kuriam taikomas tiesos kriterijus.\n" +
+    "• NUOMONĖ – subjektyvus vertinimas, kuriam tiesos kriterijus netaikomas, tačiau būtinas pakankamas faktinis pagrindas ir sąžiningumas.\n" +
+    "• Užrašas „mano nuomone“ savaime nepaverčia faktinio kaltinimo nuomone.\n" +
+    "• Teiginys vertinamas pagal jo turinį, formuluotę ir kontekstą, o ne pagal autoriaus suteiktą pavadinimą.\n\n" +
+
+    "2. ŽINIOS SĄVOKA:\n" +
+    "• Visuomenės informavimo įstatymo 2 straipsnio 84 dalis – žinia yra visuomenės informavimo priemonėse skelbiamas faktas, tikri (teisingi) duomenys.\n" +
+    "• Žinia yra teiginys, kuriuo kažkas tvirtinama, konstatuojama ar pateikiama kaip objektyviai egzistuojantis dalykas.\n" +
+    "• Faktas – tikras, nepramanytas įvykis, reiškinys ar dalykas.\n" +
+    "• Duomenys – informacija, atskleidžianti fakto turinį.\n" +
+    "• Žinia gali būti patikrinama ir įrodoma.\n" +
+    "• Jeigu paskleista žinia neatitinka tikrovės ir žemina asmens garbę bei orumą, gali atsirasti civilinė atsakomybė.\n\n" +
+
+    "3. KADA ŽINIA ŽEMINA GARBĘ IR ORUMĄ:\n" +
+    "• Žeminančiomis laikomos tikrovės neatitinkančios žinios, kurios teisės, moralės ar paprotinių normų požiūriu pažeidžia asmens garbę, orumą arba gerą vardą visuomenėje.\n" +
+    "• LAT Senato 1998-05-15 nutarimas Nr. 1.\n" +
+    "• Žeminanti informacija gali teigti apie teisės ar moralės pažeidimą, negarbingą poelgį, netinkamą elgesį šeimoje, buityje ar viešajame gyvenime, nesąžiningą veiklą.\n" +
+    "• Paskleidimui pakanka, kad informaciją sužinotų bent vienas pašalinis asmuo.\n" +
+    "• Todėl net uždara Facebook grupė ar laiškas keliems adresatams gali būti laikomi informacijos paskleidimu.\n" +
+    "• Nebūtina nurodyti asmens vardo ar pavardės – pakanka, kad aplinkiniai galėtų jį atpažinti pagal turinį ir kontekstą.\n" +
+    "• LAT bylos Nr. 3K-3-254-1075/2019 ir Nr. 3K-3-141-690/2016.\n\n" +
+
+    "4. NUOMONĖS SĄVOKA:\n" +
+    "• Visuomenės informavimo įstatymo 2 straipsnio 31 dalis apibrėžia nuomonę kaip požiūrį, nusimanymą, nuovoką, supratimą, mintis ar komentarus apie idėjas, faktų ir duomenų vertinimus, reiškinius ar įvykius.\n" +
+    "• Nuomonė paprastai yra subjektyvi.\n" +
+    "• Jai netaikomi tiesos ir tikslumo kriterijai.\n" +
+    "• Nuomonė turi būti reiškiama sąžiningai ir etiškai.\n" +
+    "• Negalima sąmoningai nuslėpti ar iškreipti faktų ir duomenų.\n" +
+    "• Teismų praktikoje nustatytas pakankamo faktinio pagrindo reikalavimas.\n" +
+    "• Nuomonės teisingumo įrodyti nereikalaujama, tačiau jos pagrindą sudarantys faktai turi būti realūs ir pakankami.\n\n" +
+
+    "5. LAT DOKTRINA DĖL ŽINIOS IR NUOMONĖS:\n" +
+    "• Žinia – informacija apie faktus ir jų duomenis, grindžiamus tiesa, kurią galima užtikrinti patikrinimo ir įrodymo priemonėmis.\n" +
+    "• Nuomonė – subjektyvus faktų ir duomenų vertinimas, požiūris, mintys, idėjos ir pastabos apie žinias.\n" +
+    "• Žiniai taikomas tiesos kriterijus.\n" +
+    "• Nuomonei tiesos kriterijus netaikomas, bet būtinas pakankamas faktinis pagrindas.\n" +
+    "• LAT Senato 1998-05-15 nutarimas Nr. 1.\n\n" +
+
+    "6. EŽTT PRAKTIKA – ALITHIA PUBLISHING COMPANY LTD IR CONSTANTINIDES PRIEŠ KIPRĄ:\n" +
+    "• Byla Nr. 17550/03, 2008-05-22, § 69.\n" +
+    "• EŽTT pabrėžė, kad faktų egzistavimą galima įrodyti, tačiau nuomonės teisingumo – ne.\n" +
+    "• Net ir nuomonei būtinas pakankamas ją pagrindžiantis faktinis pagrindas.\n" +
+    "• Jeigu faktinio pagrindo nėra, nuomonė gali būti laikoma perdėta.\n" +
+    "• EŽTK 10 straipsniui neprieštarauja pareiga įrodyti nuomonę pagrindžiančių faktų tikrumą.\n" +
+    "• Tai nereiškia, kad reikia įrodyti pačios nuomonės teisingumą.\n" +
+    "• Nuomonės laisvė nėra laisvė nuo faktų.\n\n" +
+
+    "7. GARBĖS IR ORUMO SAMPRATA:\n" +
+    "• Garbė – viešoji teigiama nuomonė apie asmenį, jo geras vardas.\n" +
+    "• Orumas – asmens savęs vertinimas, kurį lemia visuomenės įvertinimas.\n" +
+    "• LAT Senato 1998-05-15 nutarimas Nr. 1.\n" +
+    "• Šios sąvokos yra procesinis įrankis sprendžiant garbės ir orumo bylas.\n" +
+    "• Konstitucinėje teisėje orumas yra platesnė žmogaus teisių pagrindą sudaranti vertybė, įtvirtinta Konstitucijos 21 straipsnyje.\n" +
+    "• Juridinis asmuo neturi žmogaus garbės ir orumo – jis turi dalykinę reputaciją.\n" +
+    "• CK 2.24 straipsnio 8 dalis nustato garbės ir orumo gynimo taisyklių taikymą juridinio asmens dalykinei reputacijai.\n" +
+    "• Profesinė reputacija siejama su asmens profesine veikla.\n\n" +
+
+    "8. CK 2.24 STRAIPSNIS – GARBĖS IR ORUMO GYNIMAS:\n" +
+    "• 1 dalis – asmuo gali reikalauti teismo tvarka paneigti tikrovės neatitinkančius, garbę ir orumą žeminančius duomenis ir atlyginti turtinę bei neturtinę žalą.\n" +
+    "• Preziumuojama, kad paskleisti duomenys neatitinka tikrovės, kol paskleidęs asmuo neįrodo priešingai.\n" +
+    "• 2 dalis – asmuo gali surašyti paneigimą ir reikalauti jį nemokamai paskelbti. Visuomenės informavimo priemonė turi tai padaryti per dvi savaites nuo gavimo.\n" +
+    "• Atsisakyti galima, kai paneigimo turinys prieštarauja gerai moralei.\n" +
+    "• 3–4 dalys – žalos atlyginimas nagrinėjamas nepriklausomai nuo to, ar informacija buvo paneigta. Atsisakius paneigti arba to nepadarius per terminą, asmuo gali kreiptis į teismą.\n" +
+    "• 5 dalis – visuomenės informavimo priemonė atsako už žalą, jeigu žinojo arba turėjo žinoti, kad duomenys neatitinka tikrovės, arba egzistuoja kitos įstatyme nurodytos sąlygos.\n" +
+    "• Kitais atvejais atsako informaciją paskleidęs asmuo.\n" +
+    "• 6 dalis – sąžiningumo išimtis viešojo asmens ir jo valstybinės ar visuomeninės veiklos atžvilgiu.\n" +
+    "• 7–9 dalys – teismo sprendimo nevykdymo pasekmės, bauda už kiekvieną nevykdymo dieną ir normos taikymas juridinio asmens dalykinei reputacijai.\n\n" +
+
+    "9. CK 2.24 STRAIPSNIO 6 DALIS – SĄŽININGUMO IŠIMTIS:\n" +
+    "• Asmuo gali būti atleistas nuo civilinės atsakomybės už tikrovės neatitinkančių duomenų paskelbimą apie viešą asmenį ir jo veiklą, jeigu įrodo, kad veikė sąžiningai.\n" +
+    "• Taikomos trys kumuliacinės sąlygos:\n" +
+    "1) Duomenys paskelbti apie viešą asmenį.\n" +
+    "2) Duomenys susiję su jo valstybine ar visuomenine veikla, o ne privačiu gyvenimu.\n" +
+    "3) Paskelbęs asmuo įrodo, kad veikė sąžiningai, siekdamas supažindinti visuomenę su asmeniu ir jo veikla.\n" +
+    "• Sąžiningumas vertinamas pagal žurnalistinį kruopštumą.\n" +
+    "• Svarbu šaltinių patikimumas, faktų tikrinimas, kreipimasis į asmenį komentaro, skirtingų pozicijų pateikimas, publikavimo skubos pagrindimas ir klaidų taisymas.\n" +
+    "• Privataus asmens atžvilgiu ši išimtis netaikoma.\n\n" +
+
+    "10. GARBĖS IR ORUMO BYLA – ONUS PROBANDI:\n" +
+    "Ieškovas turi įrodyti tris pirmuosius elementus, o ketvirtajam taikoma prezumpcija:\n" +
+    "1) Informacijos paskleidimo faktas – įrodinėja ieškovas.\n" +
+    "2) Informacija yra apie ieškovą – įrodinėja ieškovas.\n" +
+    "3) Informacija žemina garbę ir orumą – įrodinėja ieškovas.\n" +
+    "4) Informacija neatitinka tikrovės – preziumuojama; tikrumą įrodinėja atsakovas.\n" +
+    "• Įrodinėjimo pareigos perkėlimas atsakovui kyla iš CK 2.24 straipsnio 1 dalies.\n" +
+    "• Jeigu teiginys pripažįstamas nuomone, šis keturių elementų testas netaikomas. Vertinamas faktinio pagrindo pakankamumas ir sąžiningumas.\n\n" +
+
+    "11. PRIVATAUS GYVENIMO BYLA – ONUS PROBANDI:\n" +
+    "• Taikomas penkių elementų testas:\n" +
+    "1) Informacijos paskleidimo faktas.\n" +
+    "2) Informacija yra apie ieškovą.\n" +
+    "3) Informacija susijusi su privačiu gyvenimu.\n" +
+    "4) Informacija paskleista be asmens sutikimo.\n" +
+    "5) Informacija paskleista nesant teisėto visuomenės intereso.\n" +
+    "• Privatumo byloje tiesos kriterijus nėra lemiamas.\n" +
+    "• Net teisingos informacijos apie privatų gyvenimą paskelbimas gali pažeisti asmens teises.\n" +
+    "• CK 2.23 straipsnio 4 dalis apima ir tikrovę atitinkančios informacijos apie privatų gyvenimą paskelbimą.\n" +
+    "• Gynyba „bet tai tiesa“ garbės ir orumo byloje gali būti reikšminga, o privatumo byloje savaime nepadeda.\n" +
+    "• Pagrindinė gynyba – teisėto visuomenės intereso įrodymas, vertinamas pagal Axel Springer kriterijus.\n\n" +
+
+    "12. EGZAMINUI SVARBU:\n" +
+    "• Pirmiausia būtina nustatyti, ar teiginys yra žinia, ar nuomonė.\n" +
+    "• Žiniai taikomas tiesos kriterijus, nuomonei – pakankamo faktinio pagrindo ir sąžiningumo reikalavimas.\n" +
+    "• CK 2.24 straipsnio 1 dalyje įtvirtinta tikrovės neatitikimo prezumpcija.\n" +
+    "• Viešo asmens ir jo valstybinės ar visuomeninės veiklos atveju gali būti taikoma 6 dalies sąžiningumo išimtis.\n" +
+    "• Garbės ir orumo byloje tiesos įrodinėjimo pareiga tenka atsakovui.\n" +
+    "• Privatumo byloje tiesos įrodymas savaime nepašalina pažeidimo.\n" +
+    "• Viešasis interesas nėra tas pats, kas visuomenės smalsumas."
+},
+
+{
+  id: 67,
+  title: "2. Neapykantos kurstymas, žurnalisto apsauga ir SLAPP",
+  important: true,
+  thumbnail: "https://i.pinimg.com/originals/2c/b0/71/2cb071f5837de63d0b80a12026704518.gif",
+  date: "2026-11-28",
+  author: "history.of.law",
+  category: "Europos žiniasklaidos teisė",
+  tags: [
+    "Neapykantos kalba",
+    "EŽTK 10 straipsnis",
+    "EŽTK 17 straipsnis",
+    "Féret",
+    "Le Pen",
+    "Public watchdog",
+    "Chilling effect",
+    "SLAPP",
+    "Direktyva 2024/1069"
+  ],
+  excerpt: "Neapykantos kalbos ribojimo modeliai, EŽTT Féret ir Le Pen bylos, viešojo sarginio šuns doktrina, žurnalistinio perdėjimo ribos, sankcijų atgrasomasis poveikis ir anti-SLAPP apsauga.",
+  content:
+    "1. NEAPYKANTOS KALBOS RIBOJIMO SISTEMA:\n" +
+    "• EŽTT naudoja du skirtingus teisinius mechanizmus neapykantos kalbos atvejais.\n" +
+    "• Pirmasis – EŽTK 10 straipsnio 2 dalis. Kalba patenka į saviraiškos laisvės apsaugos sritį, tačiau gali būti ribojama, jeigu tenkinamas trijų dalių testas.\n" +
+    "• Antrasis – EŽTK 17 straipsnis. Tam tikra išraiška iškeliama iš Konvencijos apsaugos, nes ja siekiama panaikinti ar sunaikinti Konvencijoje saugomas teises ir laisves.\n" +
+    "• 10 straipsnio atveju vyksta proporcingumo vertinimas, o 17 straipsnio atveju įprastas balansavimas netaikomas.\n\n" +
+
+    "2. EŽTK 17 STRAIPSNIS – PIKTNAUDŽIAVIMO TEISĖMIS DRAUDIMAS:\n" +
+    "• Jokia Konvencijos nuostata negali būti aiškinama kaip suteikianti teisę vykdyti veiklą, kuria siekiama panaikinti Konvencijoje įtvirtintas teises ar jas apriboti daugiau, nei numatyta Konvencijoje.\n" +
+    "• 17 straipsnis taikomas išskirtiniais atvejais.\n" +
+    "• Pavyzdžiai – Holokausto neigimas ir totalitarinių ideologijų propagavimas, kai kalbos tikslas yra paneigti demokratinės visuomenės pagrindus.\n" +
+    "• Jeigu taikomas 17 straipsnis, pareiškėjas negali remtis įprastu 10 straipsnio proporcingumo balansavimu.\n\n" +
+
+    "3. KELIAS A – EŽTK 10 STRAIPSNIO 2 DALIS:\n" +
+    "• Dauguma neapykantos kalbos bylų nagrinėjama pagal 10 straipsnio 2 dalį.\n" +
+    "• Vertinama, ar ribojimas nustatytas įstatymu, ar siekiama teisėto tikslo ir ar ribojimas būtinas demokratinėje visuomenėje.\n" +
+    "• Vertinamas kontekstas, kalbėtojo statusas, auditorija, sklaidos priemonė, išraiškos pobūdis ir sankcijos proporcingumas.\n" +
+    "• Šiuo keliu nagrinėtos Féret ir Le Pen bylos.\n\n" +
+
+    "4. FÉRET PRIEŠ BELGIJĄ:\n" +
+    "• Byla Nr. 15615/07, 2009-07-16.\n" +
+    "• EŽTT 10 straipsnio pažeidimo nekonstatavo 4 balsais prieš 3.\n" +
+    "• Faktai: politinės partijos „Front National“ vadovas rinkimų kampanijos metu platino lapelius, kuriuose buvo raginama pasipriešinti Belgijos islamizacijai ir gelbėti tautą nuo tariamo užkariaujančio islamo.\n" +
+    "• Pareiškėjas buvo nuteistas 250 valandų viešųjų darbų, skirta 10 mėnesių bausmė su atidėjimu ir 10 metų uždrausta būti renkamam.\n" +
+    "• EŽTT pabrėžė, kad politinei kalbai taikoma labai stipri saviraiškos laisvės apsauga, tačiau ji nėra absoliuti.\n" +
+    "• Tolerancija ir vienodo visų žmonių orumo gerbimas yra demokratinės visuomenės pagrindas.\n" +
+    "• Neapykantos kurstymui nebūtinai reikia konkretaus smurto veiksmo. Tam tikrais atvejais pakanka įžeidinėjimo, pajuokos, šmeižimo prieš gyventojų grupę arba raginimo ją diskriminuoti.\n" +
+    "• Sprendimas kritikuojamas dėl pernelyg plataus neapykantos kurstymo apibrėžimo ir galimo politinės kalbos apsaugos susilpninimo.\n" +
+    "• Sprendimas priimtas nedidele balsų persvara, todėl svarbios ir trys atskirosios teisėjų nuomonės.\n\n" +
+
+    "5. LE PEN PRIEŠ PRANCŪZIJĄ:\n" +
+    "• Byla Nr. 18788/09, 2010-04-20.\n" +
+    "• Tai sprendimas dėl priimtinumo, o ne sprendimas dėl bylos esmės.\n" +
+    "• Faktai: 2005 m. skirta 10 000 eurų bauda už interviu laikraščiui „Le Monde“, kuriame teigta, kad musulmonų skaičiaus augimas Prancūzijoje gali lemti jų valdžią šalyje.\n" +
+    "• Teismas nustatė, kad komentarais visa musulmonų bendruomenė buvo pateikta neigiamai ir supriešinta su prancūzų visuomene.\n" +
+    "• Ribojimas buvo nustatytas įstatymu ir siekė apsaugoti kitų asmenų teises.\n" +
+    "• Politiniai debatai turi stiprią apsaugą, o politikas gali naudoti tam tikrą perdėjimą ir provokaciją.\n" +
+    "• Tačiau politinė kalba negali tapti priemone kurstyti diskriminaciją ir priešiškumą gyventojų grupei.\n" +
+    "• EŽTT pripažino, kad nacionalinių teismų pateikti motyvai buvo reikšmingi ir pakankami, o sankcija nebuvo neproporcinga.\n\n" +
+
+    "6. NEAPYKANTOS KALBOS DOKTRINOS KRITIKA:\n" +
+    "• Féret byloje sprendimas priimtas 4 balsais prieš 3.\n" +
+    "• Kritikai teigia, kad neapykantos kurstymo sąvoka pernelyg išplėsta, nes nebereikalaujama nei tiesioginio smurto raginimo, nei realios grėsmės.\n" +
+    "• Kyla klausimas, kur yra riba tarp Handyside byloje saugomos šokiruojančios kalbos ir baudžiamos neapykantos kalbos.\n" +
+    "• Vertinant būtina atsižvelgti į turinį, kontekstą, kalbėtojo statusą, auditoriją ir galimas pasekmes.\n" +
+    "• Atskirosios teisėjų nuomonės yra reikšmingas teisės doktrinos analizės šaltinis, nes jose pateikti argumentai gali būti svarbūs vėlesnei praktikai.\n\n" +
+
+    "7. SPAUDA KAIP VIEŠASIS SARGINIS ŠUO – PUBLIC WATCHDOG:\n" +
+    "• Žiniasklaida atlieka viešojo sarginio šuns funkciją – kontroliuoja valdžią, tiria viešojo intereso klausimus ir informuoja visuomenę.\n" +
+    "• Kai žurnalistas veikia viešojo intereso klausimu, saviraiškos laisvės apsauga yra sustiprinta, o valstybės vertinimo laisvė mažesnė.\n" +
+    "• Sustiprinta apsauga nėra besąlyginė – žurnalistas turi veikti sąžiningai, remtis tikslia faktine baze ir laikytis profesinės etikos.\n" +
+    "• Viešojo sarginio šuns funkciją gali atlikti ne tik profesionalūs žurnalistai, bet ir NVO, mokslininkai, žmogaus teisių gynėjai bei pranešėjai.\n" +
+    "• Apsauga priklauso nuo atliekamos funkcijos, o ne vien nuo profesijos pavadinimo.\n" +
+    "• Lietuvos teisėje ši logika siejama su CK 2.24 straipsnio 6 dalimi ir Visuomenės informavimo įstatymo 2 straipsnio 31 dalimi bei 43 straipsniu.\n\n" +
+
+    "8. ŽURNALISTINIO PERDĖJIMO LAISVĖ:\n" +
+    "• Žurnalisto saviraiškos laisvė apima galimybę naudoti tam tikrą perdėjimą, ironiją, provokaciją ir aštrią kritiką.\n" +
+    "• Vien šiurkšti ar įžeidžianti kalba savaime nereiškia teisės pažeidimo.\n" +
+    "• Tačiau perdėjimas negali pakeisti faktinio pagrindo.\n" +
+    "• Kuo rimtesnis kaltinimas, tuo tvirtesnės faktinės bazės reikia.\n" +
+    "• Skaitytojui turi būti aišku, kur yra faktas, o kur autoriaus vertinimas.\n" +
+    "• Vertinama visa publikacija ir jos kontekstas, o ne izoliuota frazė.\n\n" +
+
+    "9. NOVAYA GAZETA V VORONEZHE PRIEŠ RUSIJĄ:\n" +
+    "• Byla Nr. 27570/03, 2010-12-21.\n" +
+    "• EŽTT vertino straipsnį „Atominis meras“, kuriame aprašyti Novovoronežo mero ir savivaldybės pareigūnų pažeidimai.\n" +
+    "• Teismas pripažino, kad žurnalisto kalba buvo šiurkšti ir provokatyvi, tačiau neperžengė leistinų žurnalistinio perdėjimo ribų.\n" +
+    "• Aštri, ironiška ar provokuojanti išraiška gali būti saugoma pagal EŽTK 10 straipsnį.\n" +
+    "• Tačiau jeigu vertinimas pateikiamas kaip objektyvus faktas, jam gali būti taikomas tiesos kriterijus.\n\n" +
+
+    "10. CHILLING EFFECT – ATGRASOMASIS POVEIKIS:\n" +
+    "• Chilling effect – situacija, kai sankcija arba jos grėsmė atgraso asmenį ir kitus visuomenės dalyvius nuo teisėtos saviraiškos ateityje.\n" +
+    "• Atgrasomasis poveikis gali atsirasti ne tik dėl paties ribojimo, bet ir dėl pernelyg griežtos sankcijos.\n" +
+    "• Sankcija gali sukurti baimę kritikuoti politikus, valdžios institucijas ar viešuosius asmenis.\n" +
+    "• Cumpănă ir Mazăre prieš Rumuniją [DK], Nr. 33348/96, 2004-12-17.\n" +
+    "• Žurnalistams buvo skirta septynių mėnesių laisvės atėmimo bausmė, atimtos tam tikros pilietinės teisės ir vieneriems metams uždrausta dirbti žurnalistais.\n" +
+    "• EŽTT 10 straipsnio pažeidimą konstatavo ne dėl paties nuteisimo, o dėl sankcijų sunkumo ir neproporcingumo.\n" +
+    "• Laisvės atėmimas už saviraiškos pažeidimą pateisinamas tik išimtiniais atvejais, ypač kai kurstomas smurtas ar neapykanta.\n" +
+    "• Proporcingos priemonės gali būti paneigimas, protingas neturtinės žalos atlyginimas ir etikos institucijos sprendimas.\n" +
+    "• Nepateisinamos priemonės – laisvės atėmimas, profesinės veiklos draudimas ir neproporcingai didelės piniginės sankcijos.\n\n" +
+
+    "11. SLAPP – STRATEGINIAI IEŠKINIAI PRIEŠ VISUOMENĖS DALYVAVIMĄ:\n" +
+    "• SLAPP – Strategic Lawsuits Against Public Participation.\n" +
+    "• Tai strateginiai ieškiniai, kuriais siekiama ne tiek apginti pažeistą teisę, kiek nutildyti kritiką, išsekinti žurnalistą ar visuomenės dalyvį ir atgrasyti nuo viešų diskusijų.\n" +
+    "• Tipiniai adresatai – žurnalistai, NVO, žmogaus teisių gynėjai, mokslininkai ir pranešėjai.\n" +
+    "• Atgrasomasis poveikis atsiranda dar iki teismo sprendimo: dėl bylinėjimosi išlaidų, laiko, streso ir reputacinės rizikos.\n" +
+    "• Todėl saviraiškos laisvę gali riboti pats procesas, net jeigu ieškinys vėliau atmetamas.\n" +
+    "• Klasikinis EŽTK 10 straipsnio testas ne visada pakankamai apima šį procesinį spaudimą.\n\n" +
+
+    "12. DIREKTYVA (ES) 2024/1069 – ANTI-SLAPP:\n" +
+    "• Priimta 2024-04-11, paskelbta 2024-04-16.\n" +
+    "• Reglamentuoja asmenų, dalyvaujančių visuomeniniame gyvenime, apsaugą nuo akivaizdžiai nepagrįstų reikalavimų ir piktnaudžiaujamojo pobūdžio teismo procesų.\n" +
+    "• Perkėlimo į nacionalinę teisę terminas – 2026-05-07.\n" +
+    "• Taikoma civilinėms ir komercinėms byloms su tarpvalstybiniu elementu.\n" +
+    "• Numato ankstyvo akivaizdžiai nepagrįstų ieškinių atmetimo galimybę.\n" +
+    "• Numato galimybę perkelti bylinėjimosi išlaidas ieškovui ir taikyti sankcijas už piktnaudžiavimą procesu.\n" +
+    "• Taip pat numato apsaugą nuo tam tikrų trečiųjų valstybių teismų sprendimų.\n\n" +
+
+    "13. EGZAMINUI SVARBU:\n" +
+    "• Neapykantos kalbos atvejais reikia atskirti EŽTK 10 straipsnio 2 dalį ir 17 straipsnį.\n" +
+    "• Féret byla – neapykantos kurstymui nebūtinai būtinas konkretus smurto veiksmas.\n" +
+    "• Le Pen byla – sprendimas dėl priimtinumo, o ne bylos esmės.\n" +
+    "• Public watchdog – sustiprinta žurnalistinės veiklos apsauga, susieta su sąžiningumu ir etika.\n" +
+    "• Žurnalistinis perdėjimas leidžiamas, tačiau nepakeičia faktinio pagrindo.\n" +
+    "• Chilling effect gali atsirasti dėl pačios sankcijos sunkumo.\n" +
+    "• SLAPP atveju atgrasomasis poveikis gali atsirasti dar iki teismo sprendimo.\n" +
+    "• Anti-SLAPP direktyva – Direktyva (ES) 2024/1069."
+},
+
+{
+  id: 68,
+  title: "2. Žurnalistikos etikos kodeksas ir saviraiškos laisvės ribojimai",
+  important: true,
+  thumbnail: "https://i.pinimg.com/originals/2c/b0/71/2cb071f5837de63d0b80a12026704518.gif",
+  date: "2026-11-28",
+  author: "media.law",
+  category: "Žurnalistikos etika ir žiniasklaidos teisė",
+  tags: [
+    "Visuomenės informavimo etikos kodeksas",
+    "Savireguliacija",
+    "VIĮ 43 straipsnis",
+    "Žurnalisto pareigos",
+    "Žurnalistinis sąžiningumas",
+    "Žurnalistų etikos inspektorius",
+    "Visuomenės informavimo etikos komisija",
+    "Žiniasklaidos atsakomybė"
+  ],
+  excerpt: "Žurnalistų profesinės etikos reguliavimas, informacijos tikslumo ir privatumo reikalavimai, šaltinių apsauga, interesų konfliktai, etikos pažeidimų pasekmės ir teisinės gynybos institucijos.",
+  content:
+    "1. VISUOMENĖS INFORMAVIMO ETIKOS KODEKSO PASKIRTIS:\n" +
+    "• Žurnalisto saviraiškos laisvę riboja ne tik valstybės teisės aktai, bet ir profesinės savireguliacijos taisyklės.\n" +
+    "• Lietuvos visuomenės informavimo etikos kodeksas patvirtintas 2016-02-29.\n" +
+    "• Kodeksą sudaro 7 skyriai ir 66 straipsniai.\n" +
+    "• Kodeksas nustato profesinius informacijos rinkimo, tikrinimo, skelbimo ir asmens teisių apsaugos standartus.\n" +
+    "• Jo tikslas – užtikrinti pusiausvyrą tarp teisės skleisti informaciją ir kitų žmogaus teisių.\n" +
+    "• Kodeksas nėra tradicinis Seimo priimtas teisės aktas, tačiau jo laikymasis turi teisinę reikšmę.\n\n" +
+
+    "2. SVARBIAUSI KODEKSO STRAIPSNIAI:\n" +
+    "• 1 straipsnis – teisė gauti ir skleisti informaciją yra viena pagrindinių žmogaus teisių, tačiau ją įgyvendinant būtina garantuoti visas kitas žmogaus teises ir siekti teisingos pusiausvyros.\n" +
+    "• 51 straipsnis – žurnalisto profesinė pareiga ginti žodžio laisvę.\n" +
+    "• 59 straipsnis – kodekso reikia laikytis ne tik rengiant redakcijos kūrinius, bet ir reiškiant savo nuomonę viešojoje erdvėje.\n" +
+    "• Kodeksas kyla iš profesinės savireguliacijos, o ne tiesioginės valstybės prievartos.\n" +
+    "• Jo standartas gali būti griežtesnis už minimalų teisinį reikalavimą.\n" +
+    "• Visuomenės informavimo įstatymo 43 straipsnis etikos normas įtraukia į teisinę sistemą.\n\n" +
+
+    "3. ŽURNALISTINIS SĄŽININGUMAS – TEISIŠKAI REIKŠMINGA SĄVOKA:\n" +
+    "• Žurnalistinis sąžiningumas nėra vien moralinė ar profesinė kategorija – jis turi tiesioginę teisinę reikšmę.\n" +
+    "• Visuomenės informavimo įstatymo 2 straipsnio 31 dalis reikalauja nuomonę reikšti sąžiningai ir etiškai.\n" +
+    "• CK 2.24 straipsnio 6 dalis numato, kad asmuo turi įrodyti, jog veikė sąžiningai, norėdamas pasinaudoti atsakomybės išimtimi.\n" +
+    "• Visuomenės informavimo įstatymo 43 straipsnis įtvirtina etikos normų reikšmę teisinėje sistemoje.\n" +
+    "• EŽTT sustiprintą saviraiškos laisvės apsaugą sieja su veikimu pagal žurnalistinės etikos reikalavimus.\n" +
+    "• Sąžiningumas praktiškai įrodomas patikimais šaltiniais, faktų tikrinimu, kreipimusi į asmenį komentaro, skirtingų pozicijų pateikimu ir klaidų ištaisymu.\n" +
+    "• Etikos normų šaltinis taip pat yra Europos Tarybos Parlamentinės Asamblėjos rezoliucija Nr. 1003 (1993) „Dėl žurnalistikos etikos“, kuriai Seimas pritarė 1995-09-26 nutarimu Nr. I-1046.\n\n" +
+
+    "4. INFORMACIJOS TIKSLUMO IR PATIKIMUMO RIBOJIMAI:\n" +
+    "• 3 straipsnis – negalima skleisti nuomonių, kurios pažeistų teisę ir etiką.\n" +
+    "• 4 straipsnis – žinios ir nuomonės turi būti aiškiai skiriamos; nuomonė reiškiama sąmoningai neiškreipiant faktų.\n" +
+    "• 5 straipsnis – skelbiant prieštaringą ar konfliktinę informaciją reikia pateikti ne mažiau kaip dviejų tarpusavyje nesusijusių asmenų nuomones.\n" +
+    "• 6 straipsnis – informacija turi būti grindžiama ne mažiau kaip dviem šaltiniais.\n" +
+    "• Nepatikrintą informaciją galima skelbti tik tada, kai delsimas ją skelbti būtų žalingas visuomenei ir kartu aiškiai nurodoma, kad informacija nėra patikrinta.\n" +
+    "• 8 straipsnis – antraštės, nuotraukos, anonsai ir citatos neturi iškreipti kūrinio turinio ar klaidinti.\n" +
+    "• 49 straipsnis – draudžiami garso, vaizdo ir nuotraukų montažai, iškreipiantys tikrovę; išimtis taikoma karikatūroms ir šaržams.\n" +
+    "• 17 straipsnis – klaida turi būti taisoma nedelsiant, adekvačioje vietoje ir be papildomų komentarų.\n" +
+    "• Internete pakeitus ar papildžius kūrinį, turi būti nurodoma, kad turinys buvo pakeistas ar papildytas.\n" +
+    "• 54 straipsnis – naudojantis internetu ir kitais šaltiniais būtina tikrinti jų patikimumą ir tinkamai juos nurodyti.\n" +
+    "• 56 straipsnis – naudojantis kito žurnalisto parengta informacija būtina nurodyti pirminį šaltinį.\n\n" +
+
+    "5. ŽALINGO TURINIO RIBOJIMAI:\n" +
+    "• 15 straipsnis – draudžiama skelbti informaciją, tiesiogiai ar netiesiogiai skatinančią nusikaltimus, viešosios tvarkos pažeidimus ar agresyvaus elgesio mėgdžiojimą.\n" +
+    "• Taip pat draudžiama propaguoti rūkymą, girtavimą, narkotikus ir azartinius žaidimus.\n" +
+    "• 16 straipsnis – negalima propaguoti antgamtinių ar paranormalių savybių taip, kad būtų sudaromas patikimų patarimų įspūdis.\n" +
+    "• 13 straipsnis – privaloma rūpintis nepilnamečių apsauga ir vengti informacijos, kuri jiems sukeltų sielvartą ar baimę.\n" +
+    "• 39 straipsnis – negalima piktnaudžiauti katastrofų, mirties ir smurto vaizdais, naudoti patyčių ar žeminančio sarkazmo; jautrus turinys turi būti pažymėtas.\n" +
+    "• 40–42 straipsniai – savižudybių tema turi būti pateikiama atsakingai: negalima skelbti konkretaus būdo ir detalių, romantizuoti savižudybės, būtina nurodyti pagalbos galimybes.\n" +
+    "• 21 straipsnis – vengiama nepadorių ir užgaulių žodžių bei posakių.\n\n" +
+
+    "6. GARBĖS IR ORUMO APSAUGA PAGAL KODEKSĄ:\n" +
+    "• 48 straipsnis – draudžiama žeminti ar šaipytis dėl pavardės, rasės, tautybės, etniškumo, religijos, amžiaus, lyties, seksualinės orientacijos, negalios ar fizinių duomenų.\n" +
+    "• Ši taisyklė taikoma net ir tuo atveju, kai asmuo yra padaręs nusikaltimą.\n" +
+    "• Negalima sieti įtariamojo ar nusikaltusio asmens tautybės, etninės grupės ar seksualinės orientacijos su jo padarytu nusikaltimu ir to nepagrįstai pabrėžti.\n" +
+    "• 19 straipsnis – privataus asmens kritikos ribos yra daug siauresnės nei viešojo asmens.\n" +
+    "• 20 straipsnis – neigiamai kritikuojamam asmeniui būtina suteikti galimybę paaiškinti, patikslinti arba paneigti informaciją.\n" +
+    "• Jeigu atsakyti neįmanoma arba asmuo atsisako, apie tai būtina informuoti tame pačiame kūrinyje.\n" +
+    "• 31 straipsnis – nekaltumo prezumpcija: asmenį kaltu pripažįsta tik teismas.\n" +
+    "• 32 straipsnis – draudžiama skelbti nepagrįstus, nepatikrintus ir faktais neparemtus kaltinimus.\n" +
+    "• 50 straipsnis – privaloma gerbti žmogaus teises net tada, kai žmogus nežino ar nesuvokia savo teisių; draudžiama piktnaudžiauti jo silpnybėmis ir nebrandumu.\n" +
+    "• 12 straipsnis – informaciją gavus iš sukrėtimo ar bejėgiškos būsenos paveikto žmogaus, būtina įvertinti, ar paskelbimas nepažeis jo teisių.\n\n" +
+
+    "7. PRIVATUMO IR ASMENS DUOMENŲ APSAUGA:\n" +
+    "• 30 straipsnis – informaciją apie privatų gyvenimą galima skelbti tik gavus sutikimą, išskyrus nustatytas išimtis, susijusias su viešuoju asmeniu, visuomenės interesu ar teisės pažeidimais.\n" +
+    "• 33 straipsnis – draudžiama skelbti ikiteisminio tyrimo duomenis, išskyrus viešojo intereso ir viešai prieinamų duomenų atvejus.\n" +
+    "• 34 straipsnis – draudžiama atskleisti įtariamojo tapatybę, išskyrus pagrįstą visuomenės interesą.\n" +
+    "• Jeigu įtariamojo tapatybė paskelbta visuomenės interesais, o įtarimai nepasitvirtina, visuomenę būtina nedelsiant informuoti apie asmens nekaltumą.\n" +
+    "• 35–36 straipsniai – saugoma nukentėjusiųjų ir liudytojų tapatybė.\n" +
+    "• 43–44 straipsniai – saugoma seksualinę agresiją patyrusių asmenų ir su teisės pažeidimais siejamų nepilnamečių tapatybė.\n" +
+    "• 45 straipsnis – skelbiant asmeninio pobūdžio laiškus būtinas laiško autoriaus ir adresato sutikimas; po jų mirties – atitinkamų artimųjų sutikimas.\n" +
+    "• 46 straipsnis – naudojant socialiniuose tinkluose esančią asmeninio pobūdžio informaciją būtina nurodyti šaltinį.\n" +
+    "• 47 straipsnis – sveikatos informaciją galima skelbti tik esant trims sąlygoms kartu: asmuo yra viešasis, egzistuoja viešasis interesas ir yra oficiali medicinos įstaigos išvada.\n" +
+    "• 38 straipsnis – paprastai negalima priminti apie veiką, už kurią bausmė atlikta ir teistumas išnykęs. Numatyti atvejai, susiję su tolesniu darbu, visuomenei reikšmingomis pareigomis ar sunkiomis veikomis.\n" +
+    "• 37 straipsnis – nesant viešojo intereso negalima skelbti skolininkų asmens duomenų ir informacijos apie jų mokumą.\n\n" +
+
+    "8. INFORMACIJOS RINKIMO METODŲ RIBOJIMAI:\n" +
+    "• 7 straipsnis – informacija turi būti renkama ir skelbiama tik etiškais bei teisėtais būdais.\n" +
+    "• 9 straipsnis – žurnalistas turi prisistatyti vardu ir pavarde, nurodyti atstovaujamą visuomenės informavimo priemonę, įspėti apie galimą paskelbimą ir pokalbio įrašymą.\n" +
+    "• 10 straipsnis – žurnalistas neprivalo derinti galutinio kūrinio varianto su informaciją suteikusiu asmeniu.\n" +
+    "• 11 straipsnis – negalima daryti spaudimo informacijos šaltiniui, siūlyti atlygio ar piktnaudžiauti visuomeniniu statusu.\n" +
+    "• 14 straipsnis – šaltiniui paprašius, jo tapatybė negali būti atskleista.\n" +
+    "• Nurodydamas neįvardytą šaltinį, žurnalistas ir rengėjas prisiima atsakomybę už skelbiamos informacijos patikimumą.\n" +
+    "• 2 straipsnis – informacija nėra prekė, o jos laisvė nesuderinama su pirkimu už pinigus ar kitokį atlygį.\n" +
+    "• 23–25 straipsniai – interesų konfliktai, dovanos ir profesinės informacijos naudojimas asmeninei naudai.\n" +
+    "• 23 straipsnis – žurnalisto profesinė veikla nesuderinama su darbu valstybės ir vietos valdžios institucijose bei dalyvavimu politinių partijų veikloje; kitais visuomeninės veiklos atvejais būtina vengti interesų konflikto arba atskleisti ryšius auditorijai.\n" +
+    "• 26–28 straipsniai – reklama turi būti atskirta nuo žurnalistinio turinio; paslėpta reklama draudžiama.\n" +
+    "• 28 straipsnis – žurnalistai neturi naudoti savo vardo, atvaizdo ir balso reklamai, išskyrus socialinius ar humanistinius tikslus.\n" +
+    "• 29 straipsnis – rengiant informaciją apie įmones būtina atskleisti savo ryšius su jomis.\n" +
+    "• 53 straipsnis – visuomenės informavimo priemonė negali būti naudojama asmeninėms sąskaitoms suvesti.\n\n" +
+
+    "9. KODEKSO PAŽEIDIMO PASEKMĖS:\n" +
+    "• 63 straipsnis – sudaro pagrindą taikyti žurnalistui drausminio poveikio priemones ir pašalinti jį iš profesinio susivienijimo.\n" +
+    "• 64 straipsnis – leidžia rengėją ar skleidėją priskirti profesinės etikos nesilaikančių kategorijai.\n" +
+    "• 65 straipsnis – pažeidėjas privalo paskelbti Visuomenės informavimo etikos komisijos sprendimą toje pačioje visuomenės informavimo priemonėje.\n" +
+    "• Ši pareiga gali būti taikoma ir žurnalistui asmeniškai, pavyzdžiui, jo socialinio tinklo profilyje ar tinklaraštyje, kai jis yra jų savininkas.\n" +
+    "• 60 straipsnis – viešosios informacijos rengėjai privalo turėti vidaus tvarkos taisykles ir (ar) vidaus etikos kodeksą, nustatantį žurnalistų teises, pareigas, atsakomybę ir apsaugą nuo galimo teisių suvaržymo.\n" +
+    "• 66 straipsnis – kodeksas nedraudžia vadovautis griežtesniais vidaus etikos kodeksais.\n\n" +
+
+    "10. ŽURNALISTĄ SAUGANČIOS KODEKSO NORMOS:\n" +
+    "• 22 straipsnis – žurnalistas privalo atsisakyti užduoties, kuri prieštarauja įstatymams, profesinei etikai arba jo įsitikinimams.\n" +
+    "• Tai yra pareiga, o ne vien pasirinkimo teisė.\n" +
+    "• 62 straipsnis – žurnalistas turi teisę atsisakyti autorystės, jeigu redaguojant jo kūrinio turinys buvo iš esmės iškreiptas.\n" +
+    "• Šios nuostatos saugo profesinį savarankiškumą ir žurnalisto sąžinę.\n\n" +
+
+    "11. KUR GINAMASI – SEPTYNI TEISINIAI FORUMAI:\n" +
+    "1) Visuomenės informavimo etikos komisija – vertina profesinės etikos pažeidimus; sprendimas pirmiausia turi reputacinę reikšmę.\n" +
+    "2) Žurnalistų etikos inspektoriaus tarnyba – užtikrina neteisminę asmens teisių apsaugą; sprendimai gali būti skundžiami administraciniams teismams.\n" +
+    "3) Civiliniai teismai – sprendžia paneigimo, turtinės ir neturtinės žalos klausimus pagal CK 2.24 straipsnį.\n" +
+    "4) Baudžiamieji teismai – nagrinėja šmeižimo ir neapykantos kurstymo atvejus pagal BK 154 ir 170 straipsnius.\n" +
+    "5) Administraciniai teismai ir priežiūros institucijos – vertina administracinių teisės pažeidimų ir priežiūros sprendimų teisėtumą.\n" +
+    "6) Konstitucinis Teismas – nuo 2019 m. galima individualaus konstitucinio skundo procedūra, jeigu tenkinamos jos sąlygos.\n" +
+    "7) Tarptautiniai teismai – EŽTT ir ESTT pagal jų jurisdikciją ir nustatytas procedūras.\n" +
+    "• Tas pats veiksmas gali būti vertinamas keliuose forumuose.\n" +
+    "• Kiekviena institucija taiko skirtingą teisinį ar profesinį standartą.\n" +
+    "• Etikos institucijos nustatytas pažeidimas savaime nereiškia civilinės ar baudžiamosios atsakomybės.\n" +
+    "• Teismo atmestas ieškinys savaime nereiškia, kad nebuvo profesinės etikos pažeidimo.\n\n" +
+
+    "12. NACIONALINĖS IR TARPTAUTINĖS TEISĖS SANTYKIS:\n" +
+    "• Konstitucijos 138 straipsnio 3 dalis – tarptautinės sutartys, kurias ratifikavo Lietuvos Respublikos Seimas, yra sudedamoji Lietuvos teisinės sistemos dalis.\n" +
+    "• EŽTK taikoma tiesiogiai kartu su nacionaliniais teisės aktais.\n" +
+    "• Teismai turi vadovautis EŽTT sprendimais, kuriais aiškinamos Konvencijos nuostatos.\n" +
+    "• LAT Senato 1998-05-15 nutarimas Nr. 1 pabrėžia Konvencijos tiesioginį taikymą ir EŽTT jurisprudencijos reikšmę.\n" +
+    "• Po EŽTK 11 protokolo įsigaliojimo 1998-11-01 buvusį 45 straipsnį pakeitė 32 straipsnis, todėl cituojant seną nutarimą būtina atsižvelgti į numeracijos pasikeitimą.\n" +
+    "• Šiuolaikinėje žiniasklaidos teisėje papildomą sluoksnį sudaro ES teisė: ES pagrindinių teisių chartija, DSA ir EMFA.\n\n" +
+
+    "13. JAV IR EUROPOS SAVIRAIŠKOS LAISVĖS MODELIAI:\n" +
+    "• JAV Konstitucijos pirmoji pataisa ratifikuota 1791-12-15.\n" +
+    "• Joje nustatyta, kad Kongresas negali priimti įstatymų, varžančių žodžio ar spaudos laisvę.\n" +
+    "• Pataisos tekste nėra EŽTK 10 straipsnio 2 daliai analogiškos aiškios ribojimo sąlygų sistemos.\n" +
+    "• JAV neapykantos kalba paprastai saugoma plačiau nei Europoje.\n" +
+    "• JAV ribojimo doktrinoje svarbi neatidėliotino neteisėto veiksmo kurstymo kategorija.\n" +
+    "• New York Times Co. v. Sullivan, 376 U.S. 254 (1964) – viešojo asmens ieškinyje dėl reputacijos būtina įrodyti actual malice: žinojimą apie informacijos neteisingumą arba neatsargų tiesos nepaisymą.\n" +
+    "• Lietuvos CK 2.24 straipsnio 1 dalyje veikia kitokia prezumpcija – duomenys laikomi neatitinkančiais tikrovės, kol atsakovas neįrodo priešingai.\n" +
+    "• JAV praktika naudinga lyginamajai analizei, bet negali būti tiesiogiai taikoma kaip Lietuvos teismo teisinis standartas.\n\n" +
+
+    "14. VĖLESNĖS TEMOS IR SUSIJĘ TEISĖS AKTAI:\n" +
+    "• CK 2.23 straipsnis – privatus gyvenimas.\n" +
+    "• CK 2.22 straipsnis – teisė į atvaizdą.\n" +
+    "• Viešieji ir privatūs asmenys – atskira kurso tema.\n" +
+    "• BK 170 straipsnis – neapykantos kurstymas.\n" +
+    "• Žurnalistų informacijos šaltinių apsauga – siejama su Goodwin byla ir EMFA.\n" +
+    "• Asmens duomenys – BDAR.\n\n" +
+
+    "15. EGZAMINUI SVARBIAUSIA:\n" +
+    "• Visuomenės informavimo etikos kodeksas yra savireguliacijos priemonė, tačiau jo normos teisiškai reikšmingos.\n" +
+    "• Žurnalistinis sąžiningumas yra ne tik etinė, bet ir teisinė sąvoka.\n" +
+    "• Informacija turi būti tikrinama, šaltiniai nurodomi, o klaidos taisomos nedelsiant.\n" +
+    "• Būtina atskirti reklamą nuo žurnalistinio turinio.\n" +
+    "• Privaloma saugoti privatų gyvenimą, nepilnamečius, nukentėjusiuosius, liudytojus ir informacijos šaltinius.\n" +
+    "• Žurnalistas turi teisę ir pareigą atsisakyti neteisėtos ar jo įsitikinimams prieštaraujančios užduoties.\n" +
+    "• Tas pats įvykis gali būti nagrinėjamas etikos, civilinės, baudžiamosios ir administracinės atsakomybės tvarka.\n" +
+    "• EŽTK taikoma tiesiogiai, o EŽTT jurisprudencija yra svarbi nacionalinių teismų praktikai.\n" +
+    "• JAV ir Europos saviraiškos laisvės modeliai skiriasi, todėl jų standartų negalima automatiškai sutapatinti."
 }
+
+
+
 
     ];
